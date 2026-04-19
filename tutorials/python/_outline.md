@@ -1,0 +1,335 @@
+# Python Tutorial Outline
+
+Generated from `Python Tutorial.docx`.
+
+## Python Tutorial
+
+- Python HOME
+- Python Intro
+- Python Get Started
+- Python Syntax
+  - Syntax
+  - Statements
+  - Code challenge
+- Python Output
+  - Print text
+  - Print numbers
+  - Code challenge
+- Python Comments
+  - Comments
+  - Code challenge
+- Python Data Types
+  - Data Types
+  - Code challenge
+- Python Booleans
+  - Booleans
+  - Code challenge
+- Python Variables
+  - Python Variables
+  - Variable Names
+  - Assign Multiple Values
+  - Output Variables
+  - Global Variables
+  - Variable Exercises
+  - Code Challenge
+- Python Numbers
+  - Numbers
+  - Code challenge
+- Python Operators
+  - Python Operators
+  - Arithmetic Operators
+  - Assignment Operators
+  - Comparison Operators
+  - Logical Operators
+  - Identity Operators
+  - Membership Operators
+  - Bitwise Operators
+  - Operator Precedence
+  - Code Challenge
+- Python Casting
+  - Casting
+  - Code challenge
+- Python If...Else
+  - Python If
+  - Python Elif
+  - Python Else
+  - Shorthand If
+  - Logical Operators
+  - Nested If
+  - Pass Statement
+  - Code Challenge
+- Python Match
+  - Match
+  - Code challenge
+- Python While Loops
+  - While Loops
+  - Code challenge
+- Python For Loops
+  - For Loops
+  - Code challenge
+- Python Range
+  - Range
+  - Code challenge
+- Python Strings
+  - Python Strings
+  - Slicing Strings
+  - Modify Strings
+  - Concatenate Strings
+  - Format Strings
+  - Escape Characters
+  - String Methods
+  - String Exercises
+  - Code Challenge
+- Python String Formatting
+  - String Formatting
+  - Code challenge
+- Python Functions
+  - Python Functions
+  - Python Arguments
+  - Python *args / **kwargs
+  - Python Scope
+  - Python Decorators
+  - Python Lambda
+  - Python Recursion
+  - Python Generators
+  - Code Challenge
+- Python Modules
+  - Modules
+  - Code challenge
+- Python Lists
+  - Python Lists
+  - Access List Items
+  - Change List Items
+  - Add List Items
+  - Remove List Items
+  - Loop Lists
+  - List Comprehension
+  - Sort Lists
+  - Copy Lists
+  - Join Lists
+  - List Methods
+  - List Exercises
+  - Code Challenge
+- Python Tuples
+  - Python Tuples
+  - Access Tuples
+  - Update Tuples
+  - Unpack Tuples
+  - Loop Tuples
+  - Join Tuples
+  - Tuple Methods
+  - Tuple Exercises
+  - Code Challenge
+- Python Sets
+  - Python Sets
+  - Access Set Items
+  - Add Set Items
+  - Remove Set Items
+  - Loop Sets
+  - Join Sets
+  - Frozenset
+  - Set Methods
+  - Set Exercises
+  - Code Challenge
+- Python Dictionaries
+  - Python Dictionaries
+  - Access Items
+  - Change Items
+  - Add Items
+  - Remove Items
+  - Loop Dictionaries
+  - Copy Dictionaries
+  - Nested Dictionaries
+  - Dictionary Methods
+  - Dictionary Exercises
+  - Code Challenge
+- Python Try...Except
+  - Try...Except
+  - Code challenge
+- Python Arrays
+  - Arrays
+  - Code challenge
+- Python Iterators
+  - Iterators
+  - Code challenge
+- Python Dates
+  - Dates
+  - Code challenge
+- Python Math
+  - Math
+  - Code challenge
+- Python JSON
+  - JSON
+  - Code challenge
+- Python RegEx
+  - RegEx
+  - Code challenge
+- Python PIP
+- Python None
+  - None
+  - Code challenge
+- Python User Input
+- Python VirtualEnv
+- Python Classes
+- Python OOP
+- Python Classes/Objects
+  - Classes/Objects
+  - Code challenge
+- Python __init__ Method
+  - __init__ Method
+  - Code challange
+- Python self Parameter
+  - self Parameter
+  - code challenge
+- Python Class Properties
+  - Class Properties
+  - Code challenge
+- Python Class Methods
+  - Class Methods
+  - Code challenge
+- Python Inheritance
+  - Inheritance
+  - Code challange
+- Python Polymorphism
+  - Polymorphism
+  - Code challange
+- Python Encapsulation
+  - Encapsulation
+  - Code challenge
+- Python Inner Classes
+
+## File Handling
+
+- Python File Handling
+- Python Read Files
+- Python Write/Create Files
+- Python Delete Files
+- Python Modules
+- NumPy Tutorial
+- Pandas Tutorial
+- SciPy Tutorial
+- Django Tutorial
+- Python Matplotlib
+- Matplotlib Intro
+- Matplotlib Get Started
+- Matplotlib Pyplot
+- Matplotlib Plotting
+- Matplotlib Markers
+- Matplotlib Line
+- Matplotlib Labels
+- Matplotlib Grid
+- Matplotlib Subplot
+- Matplotlib Scatter
+- Matplotlib Bars
+- Matplotlib Histograms
+- Matplotlib Pie Charts
+
+## Machine Learning
+
+- Getting Started
+- Mean Median Mode
+- Standard Deviation
+- Percentile
+- Data Distribution
+- Normal Data Distribution
+- Scatter Plot
+- Linear Regression
+- Polynomial Regression
+- Multiple Regression
+- Scale
+- Train/Test
+- Decision Tree
+- Confusion Matrix
+- Hierarchical Clustering
+- Logistic Regression
+- Grid Search
+- Categorical Data
+- K-means
+- Bootstrap Aggregation
+- Cross Validation
+- AUC - ROC Curve
+- K-nearest neighbors
+- Python DSA
+- Python DSA
+- Lists and Arrays
+- Stacks
+- Queues
+- Linked Lists
+- Hash Tables
+- Trees
+- Binary Trees
+- Binary Search Trees
+- AVL Trees
+- Graphs
+- Linear Search
+- Binary Search
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Quick Sort
+- Counting Sort
+- Radix Sort
+- Merge Sort
+- Python MySQL
+- MySQL Get Started
+- MySQL Create Database
+- MySQL Create Table
+- MySQL Insert
+- MySQL Select
+- MySQL Where
+- MySQL Order By
+- MySQL Delete
+- MySQL Drop Table
+- MySQL Update
+- MySQL Limit
+- MySQL Join
+- Python MongoDB
+- MongoDB Get Started
+- MongoDB Create DB
+- MongoDB Collection
+- MongoDB Insert
+- MongoDB Find
+- MongoDB Query
+- MongoDB Sort
+- MongoDB Delete
+- MongoDB Drop Collection
+- MongoDB Update
+- MongoDB Limit
+- Python Reference
+- Python Overview
+- Python Built-in Functions
+- Python String Methods
+- Python List Methods
+- Python Dictionary Methods
+- Python Tuple Methods
+- Python Set Methods
+- Python File Methods
+- Python Keywords
+- Python Exceptions
+- Python Glossary
+
+## Module Reference
+
+- Built-in Modules
+- Random Module
+- Requests Module
+- Statistics Module
+- Math Module
+- cMath Module
+- Python How To
+- Remove List Duplicates
+- Reverse a String
+- Add Two Numbers
+- Python Examples
+- Python Examples
+- Python Compiler
+- Python Exercises
+- Python Quiz
+- Python Challenges
+- Python Server
+- Python Syllabus
+- Python Study Plan
+- Python Interview Q&A
+- Python Bootcamp
+- Python Certificate
+- Python Training

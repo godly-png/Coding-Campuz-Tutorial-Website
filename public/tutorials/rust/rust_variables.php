@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rust Variables - CodeForge</title>
+</head>
+<body>
+    <div id="main">
+        <h1>Rust Variables</h1>
+        <p class="w3-text-grey">Rust Tutorial</p>
+        
+      <div class="w3-container w3-padding-32">
+        <div class="intro-text"><div style="font-size:1.15em;line-height:1.8;color:#475569;margin-bottom:2rem;">
+      <p><span class="premium-highlight">Rust</span> prevents common bugs at compile time while delivering C-level performance. It guarantees memory safety without a garbage collector.</p>
+      <div style="margin-top:1rem;color:#334155;font-weight:400;">
+        <p>A <strong><span class="premium-highlight">variable</span></strong> is a named container that stores a value in your program's memory. You can think of it as a labeled box.</p><p><strong><span class="premium-highlight">Key</span> concepts:</strong></p><ul><li><strong>Declaration</strong> — Creating the <span class="premium-highlight">variable</span></li><li><strong>Assignment</strong> — Giving it a value</li><li><strong>Reassignment</strong> — Changing the value later</li></ul><p>Variables can store different types of data: numbers, text, booleans, and more.</p><p><strong>Naming rules:</strong></p><ul><li>Must start with a letter or underscore</li><li>Cannot contain spaces or special characters</li><li>Should be descriptive (e.g., <code>userName</code> not <code>x</code>)</li></ul>
+      </div>
+    </div></div>
+      </div>
+
+      <div class="w3-container">
+        <h2 style="color:#0f172a;font-size:1.5em;font-weight:800;border-bottom:2px solid #e2e8f0;padding-bottom:0.5rem;">Syntax</h2>
+        <div class="w3-padding-16">
+          <p style="color:#334155;font-size:1.05em;">The <strong><span class="premium-highlight">Syntax</span></strong> for <strong>Rust Variables</strong> defines the foundational rules of how it is written in Rust.</p>
+        </div>
+      </div>
+
+      <div class="w3-container">
+        <h2 style="color:#0f172a;font-size:1.5em;font-weight:800;border-bottom:2px solid #e2e8f0;padding-bottom:0.5rem;">Example</h2>
+        <div class="w3-example">
+          <h3>Example:</h3>
+          <div class="w3-code notranslate">
+            <pre>fn main() {
+    // Immutable by default
+    let name = "Alice";
+    println!("Name: {}", name);
+    
+    // Mutable with mut
+    let mut age = 25;
+    println!("Age: {}", age);
+    age = 26;
+    println!("Next year: {}", age);
+    
+    // Shadowing
+    let x = 5;
+    let x = x + 1;
+    let x = x * 2;
+    println!("x = {}", x); // 12
+    
+    // Constants
+    const MAX_POINTS: u32 = 100_000;
+    println!("Max: {}", MAX_POINTS);
+}</pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="w3-container">
+        <h2 style="color:#0f172a;font-size:1.5em;font-weight:800;border-bottom:2px solid #e2e8f0;padding-bottom:0.5rem;">Summary</h2>
+        <div class="w3-panel w3-light-grey w3-padding-16">
+          <div style="line-height:1.9;color:#334155;">
+      <p>In this lesson, you explored <strong>Rust Variables</strong> as part of the <strong>Rust Tutorial</strong> module. By understanding the <strong><span class="premium-highlight">Syntax</span></strong> and testing the live example, you've gained practical insight into Rust implementation.</p>
+      <p>👉 Ready to advance? Navigate to the next topic to continue building your skills.</p>
+    </div>
+        </div>
+      </div>
+    
+    </div>
+</body>
+</html>

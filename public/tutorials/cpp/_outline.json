@@ -1,0 +1,833 @@
+[
+  {
+    "title": "C++ Tutorial",
+    "items": [
+      {
+        "title": "C++ HOME",
+        "key": "index"
+      },
+      {
+        "title": "C++ Intro",
+        "key": "intro"
+      },
+      {
+        "title": "C++ Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "C++ Syntax",
+        "key": "syntax",
+        "children": [
+          {
+            "title": "Syntax",
+            "key": "syntax-2"
+          },
+          {
+            "title": "Statements",
+            "key": "statements"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge"
+          }
+        ]
+      },
+      {
+        "title": "C++ Output",
+        "key": "output",
+        "children": [
+          {
+            "title": "Print text",
+            "key": "print-text"
+          },
+          {
+            "title": "Print numbers",
+            "key": "print-numbers"
+          },
+          {
+            "title": "New lines",
+            "key": "new-lines"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-2"
+          }
+        ]
+      },
+      {
+        "title": "C++ Comments",
+        "key": "comments"
+      }
+    ]
+  },
+  {
+    "title": "Variables & Data",
+    "items": [
+      {
+        "title": "C++ Variables",
+        "key": "variables",
+        "children": [
+          {
+            "title": "Declare Variables",
+            "key": "declare-variables"
+          },
+          {
+            "title": "Multiple Variables",
+            "key": "multiple-variables"
+          },
+          {
+            "title": "Identifiers",
+            "key": "identifiers"
+          },
+          {
+            "title": "Constants",
+            "key": "constants"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-3"
+          }
+        ]
+      },
+      {
+        "title": "C++ Data Types",
+        "key": "data-types",
+        "children": [
+          {
+            "title": "Basic Data Types",
+            "key": "basic-data-types"
+          },
+          {
+            "title": "Numbers",
+            "key": "numbers"
+          },
+          {
+            "title": "Booleans",
+            "key": "booleans"
+          },
+          {
+            "title": "Characters",
+            "key": "characters"
+          },
+          {
+            "title": "Strings",
+            "key": "strings"
+          },
+          {
+            "title": "The auto Keyword",
+            "key": "the-auto-keyword"
+          },
+          {
+            "title": "Real-Life Example",
+            "key": "real-life-example"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-4"
+          }
+        ]
+      },
+      {
+        "title": "C++ User Input",
+        "key": "user-input"
+      }
+    ]
+  },
+  {
+    "title": "Operators & Expressions",
+    "items": [
+      {
+        "title": "C++ Operators",
+        "key": "operators",
+        "children": [
+          {
+            "title": "Operators",
+            "key": "operators-2"
+          },
+          {
+            "title": "Arithmetic",
+            "key": "arithmetic"
+          },
+          {
+            "title": "Assignment",
+            "key": "assignment"
+          },
+          {
+            "title": "Comparison",
+            "key": "comparison"
+          },
+          {
+            "title": "Logical",
+            "key": "logical"
+          },
+          {
+            "title": "Precedence",
+            "key": "precedence"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-5"
+          }
+        ]
+      },
+      {
+        "title": "C++ Math",
+        "key": "math"
+      }
+    ]
+  },
+  {
+    "title": "Strings & Booleans",
+    "items": [
+      {
+        "title": "C++ Strings",
+        "key": "strings-2",
+        "children": [
+          {
+            "title": "Strings Intro",
+            "key": "strings-intro"
+          },
+          {
+            "title": "Concatenation",
+            "key": "concatenation"
+          },
+          {
+            "title": "Numbers and Strings",
+            "key": "numbers-and-strings"
+          },
+          {
+            "title": "String Length",
+            "key": "string-length"
+          },
+          {
+            "title": "Access Strings",
+            "key": "access-strings"
+          },
+          {
+            "title": "Special Characters",
+            "key": "special-characters"
+          },
+          {
+            "title": "User Input Strings",
+            "key": "user-input-strings"
+          },
+          {
+            "title": "Omitting Namespace",
+            "key": "omitting-namespace"
+          },
+          {
+            "title": "C-Style Strings",
+            "key": "c-style-strings"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-6"
+          }
+        ]
+      },
+      {
+        "title": "C++ Booleans",
+        "key": "booleans-2",
+        "children": [
+          {
+            "title": "Boolean Values",
+            "key": "boolean-values"
+          },
+          {
+            "title": "Boolean Expressions",
+            "key": "boolean-expressions"
+          },
+          {
+            "title": "Real-Life Example",
+            "key": "real-life-example-2"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Conditional Statements",
+    "items": [
+      {
+        "title": "C++ If...Else",
+        "key": "if-else",
+        "children": [
+          {
+            "title": "if",
+            "key": "if"
+          },
+          {
+            "title": "else",
+            "key": "else"
+          },
+          {
+            "title": "else if",
+            "key": "else-if"
+          },
+          {
+            "title": "Short hand if..else",
+            "key": "short-hand-if-else"
+          },
+          {
+            "title": "Nested if",
+            "key": "nested-if"
+          },
+          {
+            "title": "Logical Operators",
+            "key": "logical-operators"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples-2"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-8"
+          }
+        ]
+      },
+      {
+        "title": "C++ Switch",
+        "key": "switch",
+        "children": [
+          {
+            "title": "Switch",
+            "key": "switch-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-9"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Loops",
+    "items": [
+      {
+        "title": "C++ While Loop",
+        "key": "while-loop",
+        "children": [
+          {
+            "title": "While Loop",
+            "key": "while-loop-2"
+          },
+          {
+            "title": "Do/While Loop",
+            "key": "do-while-loop"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples-3"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-10"
+          }
+        ]
+      },
+      {
+        "title": "C++ For Loop",
+        "key": "for-loop",
+        "children": [
+          {
+            "title": "For Loop",
+            "key": "for-loop-2"
+          },
+          {
+            "title": "Nested Loops",
+            "key": "nested-loops"
+          },
+          {
+            "title": "The foreach Loop",
+            "key": "the-foreach-loop"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples-4"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-11"
+          }
+        ]
+      },
+      {
+        "title": "C++ Break/Continue",
+        "key": "break-continue"
+      }
+    ]
+  },
+  {
+    "title": "Arrays",
+    "items": [
+      {
+        "title": "C++ Arrays",
+        "key": "arrays",
+        "children": [
+          {
+            "title": "Arrays",
+            "key": "arrays-2"
+          },
+          {
+            "title": "Arrays and Loops",
+            "key": "arrays-and-loops"
+          },
+          {
+            "title": "Omit Array Size",
+            "key": "omit-array-size"
+          },
+          {
+            "title": "Get Array Size",
+            "key": "get-array-size"
+          },
+          {
+            "title": "Real-Life Example",
+            "key": "real-life-example-3"
+          },
+          {
+            "title": "Multidimensional Arrays",
+            "key": "multidimensional-arrays"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Advanced Variables",
+    "items": [
+      {
+        "title": "C++ References",
+        "key": "references",
+        "children": [
+          {
+            "title": "Create references",
+            "key": "create-references"
+          },
+          {
+            "title": "Memory address",
+            "key": "memory-address"
+          }
+        ]
+      },
+      {
+        "title": "C++ Pointers",
+        "key": "pointers",
+        "children": [
+          {
+            "title": "Create Pointers",
+            "key": "create-pointers"
+          },
+          {
+            "title": "Dereferencing",
+            "key": "dereferencing"
+          },
+          {
+            "title": "Modify Pointers",
+            "key": "modify-pointers"
+          }
+        ]
+      },
+      {
+        "title": "C++ Memory Management",
+        "key": "memory-management",
+        "children": [
+          {
+            "title": "Memory Management",
+            "key": "memory-management-2"
+          },
+          {
+            "title": "New and delete",
+            "key": "new-and-delete"
+          }
+        ]
+      },
+      {
+        "title": "C++ Functions",
+        "key": "functions"
+      },
+      {
+        "title": "C++ Functions",
+        "key": "functions-2"
+      },
+      {
+        "title": "C++ Function Parameters",
+        "key": "function-parameters",
+        "children": [
+          {
+            "title": "Parameters/Arguments",
+            "key": "parameters-arguments"
+          },
+          {
+            "title": "Default Parameter",
+            "key": "default-parameter"
+          },
+          {
+            "title": "Multiple Parameters",
+            "key": "multiple-parameters"
+          },
+          {
+            "title": "Return Values",
+            "key": "return-values"
+          },
+          {
+            "title": "Pass By Reference",
+            "key": "pass-by-reference"
+          },
+          {
+            "title": "Pass Arrays",
+            "key": "pass-arrays"
+          },
+          {
+            "title": "Pass Structures",
+            "key": "pass-structures"
+          },
+          {
+            "title": "Real-Life Example",
+            "key": "real-life-example-4"
+          }
+        ]
+      },
+      {
+        "title": "C++ Function Overloading",
+        "key": "function-overloading"
+      },
+      {
+        "title": "C++ Scope",
+        "key": "scope"
+      },
+      {
+        "title": "C++ Recursion",
+        "key": "recursion"
+      },
+      {
+        "title": "C++ Lambda",
+        "key": "lambda"
+      },
+      {
+        "title": "C++ Classes",
+        "key": "classes"
+      },
+      {
+        "title": "C++ OOP",
+        "key": "oop"
+      },
+      {
+        "title": "C++ Classes/Objects",
+        "key": "classes-objects"
+      },
+      {
+        "title": "C++ Class Methods",
+        "key": "class-methods"
+      },
+      {
+        "title": "C++ Constructors",
+        "key": "constructors",
+        "children": [
+          {
+            "title": "Constructors",
+            "key": "constructors-2"
+          },
+          {
+            "title": "Constructor overloading",
+            "key": "constructor-overloading"
+          }
+        ]
+      },
+      {
+        "title": "C++ Access Specifiers",
+        "key": "access-specifiers"
+      },
+      {
+        "title": "C++ Encapsulation",
+        "key": "encapsulation"
+      },
+      {
+        "title": "C++ Friend Functions",
+        "key": "friend-functions"
+      },
+      {
+        "title": "C++ Inheritance",
+        "key": "inheritance",
+        "children": [
+          {
+            "title": "Inheritance",
+            "key": "inheritance-2"
+          },
+          {
+            "title": "Multilevel Inheritance",
+            "key": "multilevel-inheritance"
+          },
+          {
+            "title": "Multiple Inheritance",
+            "key": "multiple-inheritance"
+          },
+          {
+            "title": "Access Specifiers",
+            "key": "access-specifiers-2"
+          }
+        ]
+      },
+      {
+        "title": "C++ Polymorphism",
+        "key": "polymorphism",
+        "children": [
+          {
+            "title": "Polymorphism",
+            "key": "polymorphism-2"
+          },
+          {
+            "title": "Virtual functions",
+            "key": "virtual-functions"
+          }
+        ]
+      },
+      {
+        "title": "C++ Templates",
+        "key": "templates"
+      }
+    ]
+  },
+  {
+    "title": "File Handling & Utilities",
+    "items": [
+      {
+        "title": "C++ Files",
+        "key": "files"
+      },
+      {
+        "title": "C++ Date",
+        "key": "date"
+      }
+    ]
+  },
+  {
+    "title": "Error Handling",
+    "items": [
+      {
+        "title": "C++ Errors",
+        "key": "errors"
+      },
+      {
+        "title": "C++ Errors",
+        "key": "errors-2"
+      },
+      {
+        "title": "C++ Debugging",
+        "key": "debugging"
+      },
+      {
+        "title": "C++ Exceptions",
+        "key": "exceptions"
+      },
+      {
+        "title": "C++ Input Validation",
+        "key": "input-validation"
+      }
+    ]
+  },
+  {
+    "title": "Data Structures & STL",
+    "items": [
+      {
+        "title": "C++ Data Structures",
+        "key": "data-structures"
+      },
+      {
+        "title": "C++ Data Structures & STL",
+        "key": "data-structures-and-stl"
+      },
+      {
+        "title": "C++ Vectors",
+        "key": "vectors"
+      },
+      {
+        "title": "C++ List",
+        "key": "list"
+      },
+      {
+        "title": "C++ Stacks",
+        "key": "stacks"
+      },
+      {
+        "title": "C++ Queues",
+        "key": "queues"
+      },
+      {
+        "title": "C++ Deque",
+        "key": "deque"
+      },
+      {
+        "title": "C++ Sets",
+        "key": "sets"
+      },
+      {
+        "title": "C++ Maps",
+        "key": "maps"
+      },
+      {
+        "title": "C++ Iterators",
+        "key": "iterators"
+      },
+      {
+        "title": "C++ Algorithms",
+        "key": "algorithms"
+      }
+    ]
+  },
+  {
+    "title": "Namespaces",
+    "items": [
+      {
+        "title": "C++ Namespaces",
+        "key": "namespaces"
+      },
+      {
+        "title": "C++ Namespaces",
+        "key": "namespaces-2"
+      }
+    ]
+  },
+  {
+    "title": "Projects",
+    "items": [
+      {
+        "title": "C++ Projects",
+        "key": "projects"
+      },
+      {
+        "title": "C++ Projects",
+        "key": "projects-2"
+      }
+    ]
+  },
+  {
+    "title": "How To Examples",
+    "items": [
+      {
+        "title": "C++ How To",
+        "key": "how-to"
+      },
+      {
+        "title": "C++ Add Two Numbers",
+        "key": "add-two-numbers"
+      },
+      {
+        "title": "C++ Random Numbers",
+        "key": "random-numbers"
+      }
+    ]
+  },
+  {
+    "title": "Reference",
+    "items": [
+      {
+        "title": "C++ Reference",
+        "key": "reference"
+      },
+      {
+        "title": "C++ Reference",
+        "key": "reference-2"
+      },
+      {
+        "title": "C++ Keywords",
+        "key": "keywords"
+      },
+      {
+        "title": "C++ <iostream>",
+        "key": "iostream"
+      },
+      {
+        "title": "C++ <fstream>",
+        "key": "fstream"
+      },
+      {
+        "title": "C++ <cmath>",
+        "key": "cmath"
+      },
+      {
+        "title": "C++ <string>",
+        "key": "string"
+      },
+      {
+        "title": "C++ <cstring>",
+        "key": "cstring"
+      },
+      {
+        "title": "C++ <ctime>",
+        "key": "ctime"
+      },
+      {
+        "title": "C++ <vector>",
+        "key": "vector"
+      },
+      {
+        "title": "C++ <algorithm>",
+        "key": "algorithm"
+      }
+    ]
+  },
+  {
+    "title": "Practice",
+    "items": [
+      {
+        "title": "C++ Examples",
+        "key": "examples"
+      },
+      {
+        "title": "C++ Examples",
+        "key": "examples-2"
+      },
+      {
+        "title": "C++ Real-Life Examples",
+        "key": "real-life-examples-5"
+      },
+      {
+        "title": "C++ Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "C++ Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "C++ Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "C++ Code Challenges",
+        "key": "code-challenges"
+      }
+    ]
+  },
+  {
+    "title": "Learning Resources",
+    "items": [
+      {
+        "title": "C++ Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "C++ Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "C++ Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

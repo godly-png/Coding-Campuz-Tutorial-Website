@@ -1,0 +1,2024 @@
+[
+  {
+    "bold": true,
+    "text": "Basic JavaScript",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Tutorial",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Introduction",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Where To",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Output",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Syntax",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Syntax",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Statements",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Comments",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Variables",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Let",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Const",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Types",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Operators",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Operators",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Arithmetic",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Assignment",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Comparisons",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Conditional",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS If Else",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS If Conditions",
+    "ilvl": null,
+    "sz": 24
+  },
+  {
+    "bold": false,
+    "text": "JS If",
+    "ilvl": 0,
+    "sz": 24
+  },
+  {
+    "bold": false,
+    "text": "JS If Else",
+    "ilvl": 0,
+    "sz": 24
+  },
+  {
+    "bold": false,
+    "text": "JS Ternary",
+    "ilvl": 0,
+    "sz": 24
+  },
+  {
+    "bold": false,
+    "text": "JS Switch",
+    "ilvl": 0,
+    "sz": 24
+  },
+  {
+    "bold": false,
+    "text": "JS Booleans",
+    "ilvl": 0,
+    "sz": 24
+  },
+  {
+    "bold": false,
+    "text": "JS Logical",
+    "ilvl": 0,
+    "sz": 24
+  },
+  {
+    "bold": true,
+    "text": "JS Loops",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": true,
+    "text": "JS Loops",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Loops",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Loop for",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Loop while",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Break",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Continue",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Control Flow",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Strings",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Strings",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS String Templates",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS String Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS String Search",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS String Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Numbers",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Numbers",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Numbers",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Number Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Number Properties",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Number Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Bitwise",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS BigInt",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Functions",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Functions",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "Function Path",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Intro",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Invocation",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Parameters",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Returns",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Arguments",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Expressions",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Arrow",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Function Quiz",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Objects",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Objects",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "Object Path",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Object Intro",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Object Properties",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Object Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Object this",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Object Display",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Object Constructors",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Scope",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Scope",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Scope",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Code Blocks",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Hoisting",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Strict Mode",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Dates",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Dates",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Date Formats",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Date Get",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Date Set",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Date Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS TemporalJS Temporal (New)Temporal Study PathTemporal IntroTemporal vs DateTemporal DurationTemporal InstantTemporal PlainDateTimeTemporal PlainDateTemporal PlainYearMonthTemporal PlainMonthDayTemporal PlainTimeTemporal ZonedDateTimeTemporal NowTemporal Add/SubtractTemporal Since/UntilTemporal ConversionTemporal FormatsTemporal MistakesTemporal MigrateTemporal Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Arrays",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Arrays",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Arrays",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Array Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Array Search",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Array Sort",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Array Iterations",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Array Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Array Const",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Sets",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Sets",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Sets",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Set Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Set Logic",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Set WeakSet",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Map Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Maps",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Maps",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Maps",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Map Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Map WeakMap",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Map Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Iterations",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Loops",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Loops",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Iterables",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Iterators",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Generators",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Math",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Math",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Math",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Math Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Math Random",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS RexExp",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS RexExp",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Flags",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Classes",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Metachars",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Assertions",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Quantifiers",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Patterns",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Objects",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS RegExp Methods",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Data Types",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Data Type",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Data Types",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Primitive Data",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Object Types",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS typeof",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS toString",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Type Conversion",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Destructuring",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Errors",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Errors",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Errors Intro",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Errors Silent",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Error Statements",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Error Object",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Debugging",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Debugging",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "Debugging Intro",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Debugging Console",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Debugging Breakpoints",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Debugging Errors",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Debugging Async",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Debugging Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Conventions",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Style Guide",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Style Guide",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Best Practices",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Mistakes",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Performance",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS References",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS Statements",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Statements",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Keywords",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Operators",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Precedence",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Projects",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Projects (New)",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Counter",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Event Listener",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS To-Do List",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Modal Popup",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Form Validation",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Versions",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS 2026",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2026",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2025",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2024",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2023",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2022",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2021",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2020",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2019",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2018",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2017",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2016",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Versions",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2015 (ES6)",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 2009 (ES5)",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS 1999 (ES3)",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS History",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS HTML",
+    "ilvl": null,
+    "sz": 44
+  },
+  {
+    "bold": false,
+    "text": "JS HTML DOM",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "HTML DOM",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "HTML DOM API",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Selecting Elements",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Changing HTML",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Changing CSS",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Form Validation",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "DOM Animations",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Document Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Element Reference",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "JS Events",
+    "ilvl": null,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Intro to Events",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Mouse Events",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Keyboard Events",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Load Events",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Timing Events",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Manage Events",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Event Examples",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": false,
+    "text": "Event Listener",
+    "ilvl": 0,
+    "sz": 32
+  },
+  {
+    "bold": true,
+    "text": "JS Advanced",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Functions",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Functions Advanced",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Definitions",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Callbacks",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function this",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Call",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Apply",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Bind",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function IIFE",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Closures",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Reference",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Function Quiz",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Objects",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Study Path",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Definitions",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object this",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Iterations",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Get / Set",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Management",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Protection",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Prototypes",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Object Reference",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Classes",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Classes",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Class Inheritance",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Class Static",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Asynchronous",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Path",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Intro",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Timeouts",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Callbacks",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Promises",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Await",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Fetch",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Debug",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Async Reference",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Modules",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Modules Intro",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Modules Export",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Modules Import",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Modules Namespace",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Modules Dynamic",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Meta & Proxy",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Meta Programming",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Meta Reflect",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Meta Proxy",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Meta Reference",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Typed Arrays",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Typed Arrays",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Typed Methods",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Typed Reference",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Array Buffers",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "DataViews",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Atomics",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS DOM Navigation",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "DOM Navigation",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "DOM Nodes",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "DOM Collections",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "DOM Node Lists",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Windows",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Window",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Screen",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Location",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS History",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Navigator",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Popup Alert",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Timing",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Cookies",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Web APIs",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Web APIs Intro",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Fetch API",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Geolocation API",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Web History API",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Web Pointer API",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Web Storage API",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Validation API",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "Web Worker API",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS AJAX",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX Intro",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX XMLHttp",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX Request",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX Response",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX XML File",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX PHP",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX ASP",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX Database",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX Applications",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "AJAX Examples",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS JSON",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Intro",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Syntax",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON vs XML",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Data Types",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Parse",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Stringify",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Objects",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Arrays",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON Server",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON PHP",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON HTML",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JSON JSONP",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS jQuery",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "jQuery Selectors",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "jQuery HTML",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "jQuery CSS",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "jQuery DOM",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Graphics",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Graphics",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Canvas",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Plotly",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Chart.js",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Google Chart",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS D3.js",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Examples",
+    "ilvl": null,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Examples",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS HTML DOM",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS HTML Input",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS HTML Objects",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS HTML Events",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Browser",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Editor",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Exercises",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Quiz",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Website",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Syllabus",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Study Plan",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Interview Prep",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Bootcamp",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Certificate",
+    "ilvl": 0,
+    "sz": 36
+  },
+  {
+    "bold": false,
+    "text": "JS Reference",
+    "ilvl": null,
+    "sz": 36
+  }
+]

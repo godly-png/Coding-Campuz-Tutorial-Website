@@ -1,0 +1,236 @@
+[
+  {
+    "title": "Go Tutorial",
+    "items": [
+      {
+        "title": "Go Home",
+        "key": "index"
+      },
+      {
+        "title": "Go Introduction",
+        "key": "introduction"
+      },
+      {
+        "title": "Go Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "Go Syntax",
+        "key": "syntax"
+      },
+      {
+        "title": "Go Comments",
+        "key": "comments"
+      },
+      {
+        "title": "Go Variables",
+        "key": "variables",
+        "children": [
+          {
+            "title": "Declare Variables",
+            "key": "declare-variables"
+          },
+          {
+            "title": "Declare Multiple",
+            "key": "declare-multiple"
+          },
+          {
+            "title": "Variables",
+            "key": "variables-2"
+          },
+          {
+            "title": "Naming Rules",
+            "key": "naming-rules"
+          }
+        ]
+      },
+      {
+        "title": "Go Constants",
+        "key": "constants"
+      },
+      {
+        "title": "Go Output",
+        "key": "output",
+        "children": [
+          {
+            "title": "Output functions",
+            "key": "output-functions"
+          },
+          {
+            "title": "Formatting verbs",
+            "key": "formatting-verbs"
+          }
+        ]
+      },
+      {
+        "title": "Go Data Types",
+        "key": "data-types",
+        "children": [
+          {
+            "title": "Basic Data Types",
+            "key": "basic-data-types"
+          },
+          {
+            "title": "Boolean",
+            "key": "boolean"
+          },
+          {
+            "title": "Integer",
+            "key": "integer"
+          },
+          {
+            "title": "Float",
+            "key": "float"
+          },
+          {
+            "title": "String",
+            "key": "string"
+          }
+        ]
+      },
+      {
+        "title": "Go Arrays",
+        "key": "arrays"
+      },
+      {
+        "title": "Go Slices",
+        "key": "slices",
+        "children": [
+          {
+            "title": "Create slice",
+            "key": "create-slice"
+          },
+          {
+            "title": "Modify slice",
+            "key": "modify-slice"
+          }
+        ]
+      },
+      {
+        "title": "Go Operators",
+        "key": "operators",
+        "children": [
+          {
+            "title": "Operators",
+            "key": "operators-2"
+          },
+          {
+            "title": "Arithmetic",
+            "key": "arithmetic"
+          },
+          {
+            "title": "Assignment",
+            "key": "assignment"
+          },
+          {
+            "title": "Comparison",
+            "key": "comparison"
+          },
+          {
+            "title": "Logical",
+            "key": "logical"
+          },
+          {
+            "title": "Bitwise",
+            "key": "bitwise"
+          }
+        ]
+      },
+      {
+        "title": "Go Conditions",
+        "key": "conditions",
+        "children": [
+          {
+            "title": "Conditions",
+            "key": "conditions-2"
+          },
+          {
+            "title": "if Statement",
+            "key": "if-statement"
+          },
+          {
+            "title": "if else Statement",
+            "key": "if-else-statement"
+          },
+          {
+            "title": "else if Statement",
+            "key": "else-if-statement"
+          },
+          {
+            "title": "Nested if",
+            "key": "nested-if"
+          }
+        ]
+      },
+      {
+        "title": "Go Switch",
+        "key": "switch",
+        "children": [
+          {
+            "title": "Single-case",
+            "key": "single-case"
+          },
+          {
+            "title": "Multi-case",
+            "key": "multi-case"
+          }
+        ]
+      },
+      {
+        "title": "Go Loops",
+        "key": "loops"
+      },
+      {
+        "title": "Go Functions",
+        "key": "functions",
+        "children": [
+          {
+            "title": "Create/Call Function",
+            "key": "create-call-function"
+          },
+          {
+            "title": "Parameters/Arguments",
+            "key": "parameters-arguments"
+          },
+          {
+            "title": "Function Returns",
+            "key": "function-returns"
+          },
+          {
+            "title": "Recursion",
+            "key": "recursion"
+          }
+        ]
+      },
+      {
+        "title": "Go Struct",
+        "key": "struct"
+      },
+      {
+        "title": "Go Maps",
+        "key": "maps"
+      }
+    ]
+  },
+  {
+    "title": "Go Exercises",
+    "items": [
+      {
+        "title": "Go Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "Go Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "Go Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "Go Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

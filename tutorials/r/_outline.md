@@ -1,0 +1,70 @@
+# R Tutorial Outline
+
+Generated from `R Tutorial.docx`.
+
+## R Tutorial
+
+- R HOME
+- R Intro
+- R Get Started
+- R Syntax
+  - Syntax
+  - print
+- R Comments
+- R Variables
+  - Variables
+  - Concatenate Elements
+  - Multiple Variables
+  - Variable Names
+- R Data Types
+- R Numbers
+- R Math
+- R Strings
+  - Strings
+  - Escape characters
+- R Booleans
+- R Operators
+- R If...Else
+  - If...Else
+  - Nested if
+  - And or
+- R While Loop
+- R For Loop
+  - For loop
+  - Nested loop
+- R Functions
+  - Functions
+  - Nested Functions
+  - Recursion
+  - Global Variables
+- R Data Structures
+- R Data Structures
+- R Vectors
+- R Lists
+- R Matrices
+- R Arrays
+- R Data Frames
+- R Factors
+- R Graphics
+- R Plot
+- R Line
+- R Scatterplot
+- R Pie Charts
+- R Bars
+- R Statistics
+- R Statistics Intro
+- R Data Set
+- R Max and Min
+- R Mean Median Mode
+  - R Mean
+  - R Median
+  - R Mode
+- R Percentiles
+- R Examples
+- R Examples
+- R Compiler
+- R Exercises
+- R Quiz
+- R Syllabus
+- R Study Plan
+- R Certificate

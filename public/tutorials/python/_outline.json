@@ -1,0 +1,1378 @@
+[
+  {
+    "title": "Python Tutorial",
+    "items": [
+      {
+        "title": "Python HOME",
+        "key": "index"
+      },
+      {
+        "title": "Python Intro",
+        "key": "intro"
+      },
+      {
+        "title": "Python Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "Python Syntax",
+        "key": "syntax",
+        "children": [
+          {
+            "title": "Syntax",
+            "key": "syntax-2"
+          },
+          {
+            "title": "Statements",
+            "key": "statements"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge"
+          }
+        ]
+      },
+      {
+        "title": "Python Output",
+        "key": "output",
+        "children": [
+          {
+            "title": "Print text",
+            "key": "print-text"
+          },
+          {
+            "title": "Print numbers",
+            "key": "print-numbers"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-2"
+          }
+        ]
+      },
+      {
+        "title": "Python Comments",
+        "key": "comments",
+        "children": [
+          {
+            "title": "Comments",
+            "key": "comments-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-3"
+          }
+        ]
+      },
+      {
+        "title": "Python Data Types",
+        "key": "data-types",
+        "children": [
+          {
+            "title": "Data Types",
+            "key": "data-types-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-4"
+          }
+        ]
+      },
+      {
+        "title": "Python Booleans",
+        "key": "booleans",
+        "children": [
+          {
+            "title": "Booleans",
+            "key": "booleans-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-5"
+          }
+        ]
+      },
+      {
+        "title": "Python Variables",
+        "key": "variables",
+        "children": [
+          {
+            "title": "Python Variables",
+            "key": "variables-2"
+          },
+          {
+            "title": "Variable Names",
+            "key": "variable-names"
+          },
+          {
+            "title": "Assign Multiple Values",
+            "key": "assign-multiple-values"
+          },
+          {
+            "title": "Output Variables",
+            "key": "output-variables"
+          },
+          {
+            "title": "Global Variables",
+            "key": "global-variables"
+          },
+          {
+            "title": "Variable Exercises",
+            "key": "variable-exercises"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-6"
+          }
+        ]
+      },
+      {
+        "title": "Python Numbers",
+        "key": "numbers",
+        "children": [
+          {
+            "title": "Numbers",
+            "key": "numbers-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-7"
+          }
+        ]
+      },
+      {
+        "title": "Python Operators",
+        "key": "operators",
+        "children": [
+          {
+            "title": "Python Operators",
+            "key": "operators-2"
+          },
+          {
+            "title": "Arithmetic Operators",
+            "key": "arithmetic-operators"
+          },
+          {
+            "title": "Assignment Operators",
+            "key": "assignment-operators"
+          },
+          {
+            "title": "Comparison Operators",
+            "key": "comparison-operators"
+          },
+          {
+            "title": "Logical Operators",
+            "key": "logical-operators"
+          },
+          {
+            "title": "Identity Operators",
+            "key": "identity-operators"
+          },
+          {
+            "title": "Membership Operators",
+            "key": "membership-operators"
+          },
+          {
+            "title": "Bitwise Operators",
+            "key": "bitwise-operators"
+          },
+          {
+            "title": "Operator Precedence",
+            "key": "operator-precedence"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-8"
+          }
+        ]
+      },
+      {
+        "title": "Python Casting",
+        "key": "casting",
+        "children": [
+          {
+            "title": "Casting",
+            "key": "casting-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-9"
+          }
+        ]
+      },
+      {
+        "title": "Python If...Else",
+        "key": "if-else",
+        "children": [
+          {
+            "title": "Python If",
+            "key": "if"
+          },
+          {
+            "title": "Python Elif",
+            "key": "elif"
+          },
+          {
+            "title": "Python Else",
+            "key": "else"
+          },
+          {
+            "title": "Shorthand If",
+            "key": "shorthand-if"
+          },
+          {
+            "title": "Logical Operators",
+            "key": "logical-operators-2"
+          },
+          {
+            "title": "Nested If",
+            "key": "nested-if"
+          },
+          {
+            "title": "Pass Statement",
+            "key": "pass-statement"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-10"
+          }
+        ]
+      },
+      {
+        "title": "Python Match",
+        "key": "match",
+        "children": [
+          {
+            "title": "Match",
+            "key": "match-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-11"
+          }
+        ]
+      },
+      {
+        "title": "Python While Loops",
+        "key": "while-loops",
+        "children": [
+          {
+            "title": "While Loops",
+            "key": "while-loops-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-12"
+          }
+        ]
+      },
+      {
+        "title": "Python For Loops",
+        "key": "for-loops",
+        "children": [
+          {
+            "title": "For Loops",
+            "key": "for-loops-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-13"
+          }
+        ]
+      },
+      {
+        "title": "Python Range",
+        "key": "range",
+        "children": [
+          {
+            "title": "Range",
+            "key": "range-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-14"
+          }
+        ]
+      },
+      {
+        "title": "Python Strings",
+        "key": "strings",
+        "children": [
+          {
+            "title": "Python Strings",
+            "key": "strings-2"
+          },
+          {
+            "title": "Slicing Strings",
+            "key": "slicing-strings"
+          },
+          {
+            "title": "Modify Strings",
+            "key": "modify-strings"
+          },
+          {
+            "title": "Concatenate Strings",
+            "key": "concatenate-strings"
+          },
+          {
+            "title": "Format Strings",
+            "key": "format-strings"
+          },
+          {
+            "title": "Escape Characters",
+            "key": "escape-characters"
+          },
+          {
+            "title": "String Methods",
+            "key": "string-methods"
+          },
+          {
+            "title": "String Exercises",
+            "key": "string-exercises"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-15"
+          }
+        ]
+      },
+      {
+        "title": "Python String Formatting",
+        "key": "string-formatting",
+        "children": [
+          {
+            "title": "String Formatting",
+            "key": "string-formatting-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-16"
+          }
+        ]
+      },
+      {
+        "title": "Python Functions",
+        "key": "functions",
+        "children": [
+          {
+            "title": "Python Functions",
+            "key": "functions-2"
+          },
+          {
+            "title": "Python Arguments",
+            "key": "arguments"
+          },
+          {
+            "title": "Python *args / **kwargs",
+            "key": "args-kwargs"
+          },
+          {
+            "title": "Python Scope",
+            "key": "scope"
+          },
+          {
+            "title": "Python Decorators",
+            "key": "decorators"
+          },
+          {
+            "title": "Python Lambda",
+            "key": "lambda"
+          },
+          {
+            "title": "Python Recursion",
+            "key": "recursion"
+          },
+          {
+            "title": "Python Generators",
+            "key": "generators"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-17"
+          }
+        ]
+      },
+      {
+        "title": "Python Modules",
+        "key": "modules",
+        "children": [
+          {
+            "title": "Modules",
+            "key": "modules-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-18"
+          }
+        ]
+      },
+      {
+        "title": "Python Lists",
+        "key": "lists",
+        "children": [
+          {
+            "title": "Python Lists",
+            "key": "lists-2"
+          },
+          {
+            "title": "Access List Items",
+            "key": "access-list-items"
+          },
+          {
+            "title": "Change List Items",
+            "key": "change-list-items"
+          },
+          {
+            "title": "Add List Items",
+            "key": "add-list-items"
+          },
+          {
+            "title": "Remove List Items",
+            "key": "remove-list-items"
+          },
+          {
+            "title": "Loop Lists",
+            "key": "loop-lists"
+          },
+          {
+            "title": "List Comprehension",
+            "key": "list-comprehension"
+          },
+          {
+            "title": "Sort Lists",
+            "key": "sort-lists"
+          },
+          {
+            "title": "Copy Lists",
+            "key": "copy-lists"
+          },
+          {
+            "title": "Join Lists",
+            "key": "join-lists"
+          },
+          {
+            "title": "List Methods",
+            "key": "list-methods"
+          },
+          {
+            "title": "List Exercises",
+            "key": "list-exercises"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-19"
+          }
+        ]
+      },
+      {
+        "title": "Python Tuples",
+        "key": "tuples",
+        "children": [
+          {
+            "title": "Python Tuples",
+            "key": "tuples-2"
+          },
+          {
+            "title": "Access Tuples",
+            "key": "access-tuples"
+          },
+          {
+            "title": "Update Tuples",
+            "key": "update-tuples"
+          },
+          {
+            "title": "Unpack Tuples",
+            "key": "unpack-tuples"
+          },
+          {
+            "title": "Loop Tuples",
+            "key": "loop-tuples"
+          },
+          {
+            "title": "Join Tuples",
+            "key": "join-tuples"
+          },
+          {
+            "title": "Tuple Methods",
+            "key": "tuple-methods"
+          },
+          {
+            "title": "Tuple Exercises",
+            "key": "tuple-exercises"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-20"
+          }
+        ]
+      },
+      {
+        "title": "Python Sets",
+        "key": "sets",
+        "children": [
+          {
+            "title": "Python Sets",
+            "key": "sets-2"
+          },
+          {
+            "title": "Access Set Items",
+            "key": "access-set-items"
+          },
+          {
+            "title": "Add Set Items",
+            "key": "add-set-items"
+          },
+          {
+            "title": "Remove Set Items",
+            "key": "remove-set-items"
+          },
+          {
+            "title": "Loop Sets",
+            "key": "loop-sets"
+          },
+          {
+            "title": "Join Sets",
+            "key": "join-sets"
+          },
+          {
+            "title": "Frozenset",
+            "key": "frozenset"
+          },
+          {
+            "title": "Set Methods",
+            "key": "set-methods"
+          },
+          {
+            "title": "Set Exercises",
+            "key": "set-exercises"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-21"
+          }
+        ]
+      },
+      {
+        "title": "Python Dictionaries",
+        "key": "dictionaries",
+        "children": [
+          {
+            "title": "Python Dictionaries",
+            "key": "dictionaries-2"
+          },
+          {
+            "title": "Access Items",
+            "key": "access-items"
+          },
+          {
+            "title": "Change Items",
+            "key": "change-items"
+          },
+          {
+            "title": "Add Items",
+            "key": "add-items"
+          },
+          {
+            "title": "Remove Items",
+            "key": "remove-items"
+          },
+          {
+            "title": "Loop Dictionaries",
+            "key": "loop-dictionaries"
+          },
+          {
+            "title": "Copy Dictionaries",
+            "key": "copy-dictionaries"
+          },
+          {
+            "title": "Nested Dictionaries",
+            "key": "nested-dictionaries"
+          },
+          {
+            "title": "Dictionary Methods",
+            "key": "dictionary-methods"
+          },
+          {
+            "title": "Dictionary Exercises",
+            "key": "dictionary-exercises"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-22"
+          }
+        ]
+      },
+      {
+        "title": "Python Try...Except",
+        "key": "try-except",
+        "children": [
+          {
+            "title": "Try...Except",
+            "key": "try-except-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-23"
+          }
+        ]
+      },
+      {
+        "title": "Python Arrays",
+        "key": "arrays",
+        "children": [
+          {
+            "title": "Arrays",
+            "key": "arrays-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-24"
+          }
+        ]
+      },
+      {
+        "title": "Python Iterators",
+        "key": "iterators",
+        "children": [
+          {
+            "title": "Iterators",
+            "key": "iterators-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-25"
+          }
+        ]
+      },
+      {
+        "title": "Python Dates",
+        "key": "dates",
+        "children": [
+          {
+            "title": "Dates",
+            "key": "dates-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-26"
+          }
+        ]
+      },
+      {
+        "title": "Python Math",
+        "key": "math",
+        "children": [
+          {
+            "title": "Math",
+            "key": "math-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-27"
+          }
+        ]
+      },
+      {
+        "title": "Python JSON",
+        "key": "json",
+        "children": [
+          {
+            "title": "JSON",
+            "key": "json-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-28"
+          }
+        ]
+      },
+      {
+        "title": "Python RegEx",
+        "key": "regex",
+        "children": [
+          {
+            "title": "RegEx",
+            "key": "regex-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-29"
+          }
+        ]
+      },
+      {
+        "title": "Python PIP",
+        "key": "pip"
+      },
+      {
+        "title": "Python None",
+        "key": "none",
+        "children": [
+          {
+            "title": "None",
+            "key": "none-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-30"
+          }
+        ]
+      },
+      {
+        "title": "Python User Input",
+        "key": "user-input"
+      },
+      {
+        "title": "Python VirtualEnv",
+        "key": "virtualenv"
+      },
+      {
+        "title": "Python Classes",
+        "key": "classes"
+      },
+      {
+        "title": "Python OOP",
+        "key": "oop"
+      },
+      {
+        "title": "Python Classes/Objects",
+        "key": "classes-objects",
+        "children": [
+          {
+            "title": "Classes/Objects",
+            "key": "classes-objects-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-31"
+          }
+        ]
+      },
+      {
+        "title": "Python __init__ Method",
+        "key": "init-method",
+        "children": [
+          {
+            "title": "__init__ Method",
+            "key": "init-method-2"
+          },
+          {
+            "title": "Code challange",
+            "key": "code-challange"
+          }
+        ]
+      },
+      {
+        "title": "Python self Parameter",
+        "key": "self-parameter",
+        "children": [
+          {
+            "title": "self Parameter",
+            "key": "self-parameter-2"
+          },
+          {
+            "title": "code challenge",
+            "key": "code-challenge-32"
+          }
+        ]
+      },
+      {
+        "title": "Python Class Properties",
+        "key": "class-properties",
+        "children": [
+          {
+            "title": "Class Properties",
+            "key": "class-properties-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-33"
+          }
+        ]
+      },
+      {
+        "title": "Python Class Methods",
+        "key": "class-methods",
+        "children": [
+          {
+            "title": "Class Methods",
+            "key": "class-methods-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-34"
+          }
+        ]
+      },
+      {
+        "title": "Python Inheritance",
+        "key": "inheritance",
+        "children": [
+          {
+            "title": "Inheritance",
+            "key": "inheritance-2"
+          },
+          {
+            "title": "Code challange",
+            "key": "code-challange-2"
+          }
+        ]
+      },
+      {
+        "title": "Python Polymorphism",
+        "key": "polymorphism",
+        "children": [
+          {
+            "title": "Polymorphism",
+            "key": "polymorphism-2"
+          },
+          {
+            "title": "Code challange",
+            "key": "code-challange-3"
+          }
+        ]
+      },
+      {
+        "title": "Python Encapsulation",
+        "key": "encapsulation",
+        "children": [
+          {
+            "title": "Encapsulation",
+            "key": "encapsulation-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-35"
+          }
+        ]
+      },
+      {
+        "title": "Python Inner Classes",
+        "key": "inner-classes"
+      }
+    ]
+  },
+  {
+    "title": "File Handling",
+    "items": [
+      {
+        "title": "Python File Handling",
+        "key": "file-handling"
+      },
+      {
+        "title": "Python Read Files",
+        "key": "read-files"
+      },
+      {
+        "title": "Python Write/Create Files",
+        "key": "write-create-files"
+      },
+      {
+        "title": "Python Delete Files",
+        "key": "delete-files"
+      },
+      {
+        "title": "Python Modules",
+        "key": "modules-3"
+      },
+      {
+        "title": "NumPy Tutorial",
+        "key": "numpy-tutorial"
+      },
+      {
+        "title": "Pandas Tutorial",
+        "key": "pandas-tutorial"
+      },
+      {
+        "title": "SciPy Tutorial",
+        "key": "scipy-tutorial"
+      },
+      {
+        "title": "Django Tutorial",
+        "key": "django-tutorial"
+      },
+      {
+        "title": "Python Matplotlib",
+        "key": "matplotlib"
+      },
+      {
+        "title": "Matplotlib Intro",
+        "key": "matplotlib-intro"
+      },
+      {
+        "title": "Matplotlib Get Started",
+        "key": "matplotlib-get-started"
+      },
+      {
+        "title": "Matplotlib Pyplot",
+        "key": "matplotlib-pyplot"
+      },
+      {
+        "title": "Matplotlib Plotting",
+        "key": "matplotlib-plotting"
+      },
+      {
+        "title": "Matplotlib Markers",
+        "key": "matplotlib-markers"
+      },
+      {
+        "title": "Matplotlib Line",
+        "key": "matplotlib-line"
+      },
+      {
+        "title": "Matplotlib Labels",
+        "key": "matplotlib-labels"
+      },
+      {
+        "title": "Matplotlib Grid",
+        "key": "matplotlib-grid"
+      },
+      {
+        "title": "Matplotlib Subplot",
+        "key": "matplotlib-subplot"
+      },
+      {
+        "title": "Matplotlib Scatter",
+        "key": "matplotlib-scatter"
+      },
+      {
+        "title": "Matplotlib Bars",
+        "key": "matplotlib-bars"
+      },
+      {
+        "title": "Matplotlib Histograms",
+        "key": "matplotlib-histograms"
+      },
+      {
+        "title": "Matplotlib Pie Charts",
+        "key": "matplotlib-pie-charts"
+      }
+    ]
+  },
+  {
+    "title": "Machine Learning",
+    "items": [
+      {
+        "title": "Getting Started",
+        "key": "getting-started"
+      },
+      {
+        "title": "Mean Median Mode",
+        "key": "mean-median-mode"
+      },
+      {
+        "title": "Standard Deviation",
+        "key": "standard-deviation"
+      },
+      {
+        "title": "Percentile",
+        "key": "percentile"
+      },
+      {
+        "title": "Data Distribution",
+        "key": "data-distribution"
+      },
+      {
+        "title": "Normal Data Distribution",
+        "key": "normal-data-distribution"
+      },
+      {
+        "title": "Scatter Plot",
+        "key": "scatter-plot"
+      },
+      {
+        "title": "Linear Regression",
+        "key": "linear-regression"
+      },
+      {
+        "title": "Polynomial Regression",
+        "key": "polynomial-regression"
+      },
+      {
+        "title": "Multiple Regression",
+        "key": "multiple-regression"
+      },
+      {
+        "title": "Scale",
+        "key": "scale"
+      },
+      {
+        "title": "Train/Test",
+        "key": "train-test"
+      },
+      {
+        "title": "Decision Tree",
+        "key": "decision-tree"
+      },
+      {
+        "title": "Confusion Matrix",
+        "key": "confusion-matrix"
+      },
+      {
+        "title": "Hierarchical Clustering",
+        "key": "hierarchical-clustering"
+      },
+      {
+        "title": "Logistic Regression",
+        "key": "logistic-regression"
+      },
+      {
+        "title": "Grid Search",
+        "key": "grid-search"
+      },
+      {
+        "title": "Categorical Data",
+        "key": "categorical-data"
+      },
+      {
+        "title": "K-means",
+        "key": "k-means"
+      },
+      {
+        "title": "Bootstrap Aggregation",
+        "key": "bootstrap-aggregation"
+      },
+      {
+        "title": "Cross Validation",
+        "key": "cross-validation"
+      },
+      {
+        "title": "AUC - ROC Curve",
+        "key": "auc-roc-curve"
+      },
+      {
+        "title": "K-nearest neighbors",
+        "key": "k-nearest-neighbors"
+      },
+      {
+        "title": "Python DSA",
+        "key": "dsa"
+      },
+      {
+        "title": "Python DSA",
+        "key": "dsa-2"
+      },
+      {
+        "title": "Lists and Arrays",
+        "key": "lists-and-arrays"
+      },
+      {
+        "title": "Stacks",
+        "key": "stacks"
+      },
+      {
+        "title": "Queues",
+        "key": "queues"
+      },
+      {
+        "title": "Linked Lists",
+        "key": "linked-lists"
+      },
+      {
+        "title": "Hash Tables",
+        "key": "hash-tables"
+      },
+      {
+        "title": "Trees",
+        "key": "trees"
+      },
+      {
+        "title": "Binary Trees",
+        "key": "binary-trees"
+      },
+      {
+        "title": "Binary Search Trees",
+        "key": "binary-search-trees"
+      },
+      {
+        "title": "AVL Trees",
+        "key": "avl-trees"
+      },
+      {
+        "title": "Graphs",
+        "key": "graphs"
+      },
+      {
+        "title": "Linear Search",
+        "key": "linear-search"
+      },
+      {
+        "title": "Binary Search",
+        "key": "binary-search"
+      },
+      {
+        "title": "Bubble Sort",
+        "key": "bubble-sort"
+      },
+      {
+        "title": "Selection Sort",
+        "key": "selection-sort"
+      },
+      {
+        "title": "Insertion Sort",
+        "key": "insertion-sort"
+      },
+      {
+        "title": "Quick Sort",
+        "key": "quick-sort"
+      },
+      {
+        "title": "Counting Sort",
+        "key": "counting-sort"
+      },
+      {
+        "title": "Radix Sort",
+        "key": "radix-sort"
+      },
+      {
+        "title": "Merge Sort",
+        "key": "merge-sort"
+      },
+      {
+        "title": "Python MySQL",
+        "key": "mysql"
+      },
+      {
+        "title": "MySQL Get Started",
+        "key": "mysql-get-started"
+      },
+      {
+        "title": "MySQL Create Database",
+        "key": "mysql-create-database"
+      },
+      {
+        "title": "MySQL Create Table",
+        "key": "mysql-create-table"
+      },
+      {
+        "title": "MySQL Insert",
+        "key": "mysql-insert"
+      },
+      {
+        "title": "MySQL Select",
+        "key": "mysql-select"
+      },
+      {
+        "title": "MySQL Where",
+        "key": "mysql-where"
+      },
+      {
+        "title": "MySQL Order By",
+        "key": "mysql-order-by"
+      },
+      {
+        "title": "MySQL Delete",
+        "key": "mysql-delete"
+      },
+      {
+        "title": "MySQL Drop Table",
+        "key": "mysql-drop-table"
+      },
+      {
+        "title": "MySQL Update",
+        "key": "mysql-update"
+      },
+      {
+        "title": "MySQL Limit",
+        "key": "mysql-limit"
+      },
+      {
+        "title": "MySQL Join",
+        "key": "mysql-join"
+      },
+      {
+        "title": "Python MongoDB",
+        "key": "mongodb"
+      },
+      {
+        "title": "MongoDB Get Started",
+        "key": "mongodb-get-started"
+      },
+      {
+        "title": "MongoDB Create DB",
+        "key": "mongodb-create-db"
+      },
+      {
+        "title": "MongoDB Collection",
+        "key": "mongodb-collection"
+      },
+      {
+        "title": "MongoDB Insert",
+        "key": "mongodb-insert"
+      },
+      {
+        "title": "MongoDB Find",
+        "key": "mongodb-find"
+      },
+      {
+        "title": "MongoDB Query",
+        "key": "mongodb-query"
+      },
+      {
+        "title": "MongoDB Sort",
+        "key": "mongodb-sort"
+      },
+      {
+        "title": "MongoDB Delete",
+        "key": "mongodb-delete"
+      },
+      {
+        "title": "MongoDB Drop Collection",
+        "key": "mongodb-drop-collection"
+      },
+      {
+        "title": "MongoDB Update",
+        "key": "mongodb-update"
+      },
+      {
+        "title": "MongoDB Limit",
+        "key": "mongodb-limit"
+      },
+      {
+        "title": "Python Reference",
+        "key": "reference"
+      },
+      {
+        "title": "Python Overview",
+        "key": "overview"
+      },
+      {
+        "title": "Python Built-in Functions",
+        "key": "built-in-functions"
+      },
+      {
+        "title": "Python String Methods",
+        "key": "string-methods-2"
+      },
+      {
+        "title": "Python List Methods",
+        "key": "list-methods-2"
+      },
+      {
+        "title": "Python Dictionary Methods",
+        "key": "dictionary-methods-2"
+      },
+      {
+        "title": "Python Tuple Methods",
+        "key": "tuple-methods-2"
+      },
+      {
+        "title": "Python Set Methods",
+        "key": "set-methods-2"
+      },
+      {
+        "title": "Python File Methods",
+        "key": "file-methods"
+      },
+      {
+        "title": "Python Keywords",
+        "key": "keywords"
+      },
+      {
+        "title": "Python Exceptions",
+        "key": "exceptions"
+      },
+      {
+        "title": "Python Glossary",
+        "key": "glossary"
+      }
+    ]
+  },
+  {
+    "title": "Module Reference",
+    "items": [
+      {
+        "title": "Built-in Modules",
+        "key": "built-in-modules"
+      },
+      {
+        "title": "Random Module",
+        "key": "random-module"
+      },
+      {
+        "title": "Requests Module",
+        "key": "requests-module"
+      },
+      {
+        "title": "Statistics Module",
+        "key": "statistics-module"
+      },
+      {
+        "title": "Math Module",
+        "key": "math-module"
+      },
+      {
+        "title": "cMath Module",
+        "key": "cmath-module"
+      },
+      {
+        "title": "Python How To",
+        "key": "how-to"
+      },
+      {
+        "title": "Remove List Duplicates",
+        "key": "remove-list-duplicates"
+      },
+      {
+        "title": "Reverse a String",
+        "key": "reverse-a-string"
+      },
+      {
+        "title": "Add Two Numbers",
+        "key": "add-two-numbers"
+      },
+      {
+        "title": "Python Examples",
+        "key": "examples"
+      },
+      {
+        "title": "Python Examples",
+        "key": "examples-2"
+      },
+      {
+        "title": "Python Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "Python Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "Python Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "Python Challenges",
+        "key": "challenges"
+      },
+      {
+        "title": "Python Server",
+        "key": "server"
+      },
+      {
+        "title": "Python Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "Python Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "Python Interview Q&A",
+        "key": "interview-q-and-a"
+      },
+      {
+        "title": "Python Bootcamp",
+        "key": "bootcamp"
+      },
+      {
+        "title": "Python Certificate",
+        "key": "certificate"
+      },
+      {
+        "title": "Python Training",
+        "key": "training"
+      }
+    ]
+  }
+]

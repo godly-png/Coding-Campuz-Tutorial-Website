@@ -1,0 +1,422 @@
+# CSS Tutorial Outline
+
+Generated from `Css language.docx`.
+
+## CSS Tutorial
+
+- CSS HOME
+- CSS Introduction
+- CSS Syntax
+- CSS Selectors
+  - Selectors
+  - Grouping selectors
+  - Code challenge
+- CSS How To
+  - Add external css
+  - Add internal css
+  - Add inline style
+  - Multiple style sheets
+  - Code challenge
+- CSS Comments
+- CSS Errors
+- CSS Colors
+  - Colors
+  - Rgb
+  - Hex
+  - Hsl
+  - Code challenge
+- CSS Backgrounds
+  - Background color
+  - Background image
+  - Background repeat
+  - Background attachment
+  - Background shorthand
+  - Code challenge
+- CSS Borders
+  - Border style
+  - Border color
+  - Border width
+  - Border sides
+  - Border shorthand
+  - Rounded Borders
+  - Code challenge
+- CSS Margins
+  - Margins
+  - Margin collapse
+  - Code challenge
+- CSS Padding
+  - Padding
+  - Padding-box-sizing
+  - Code challenge
+- CSS Height / Width
+  - Height / Width
+  - Min\max
+  - Code challenge
+- CSS Box Model
+  - Box model
+  - Code challenge
+- CSS Outline
+  - Outline style
+  - Outline width
+  - Outline color
+  - Outline shorthand
+  - Outline offset
+  - Code challenge
+- CSS Text
+  - Text color
+  - Text alignment
+  - Text decoration
+  - Text decoration style
+  - Text transformation
+  - Text spacing
+  - Text shadow
+  - Code challenge
+- CSS Fonts
+  - Font family
+  - Font web safe
+  - Font fallback
+  - Font style
+  - Font size
+  - Font google
+  - Font pairings
+  - Font shorthand
+  - Code challenge
+- CSS Icons
+  - Icons:font Awesome
+  - Icons:bootstrap
+  - Icons:google
+  - Code challenge
+- CSS Links
+  - Styling links
+  - Link buttons
+  - Code challenge
+- CSS Lists
+  - Styling lists
+  - Code challenge
+- CSS Tables
+  - Table border
+  - Table size
+  - Table alignment
+  - Table styling
+  - Table responsive
+  - Code challenge
+- CSS Display
+  - Display
+  - Visibility or hide
+  - Code challenge
+- CSS Max-width
+  - Max-width
+  - Code challenge
+- CSS Position
+  - Static/relative positions
+  - Fixed/Absolute positions
+  - Sticky positions
+  - Code challenge
+- CSS Position Offsets
+  - Offset
+  - Code challenge
+- CSS Z-index
+  - z-index
+  - code challenge
+- CSS Overflow
+  - Overflow
+  - Overflow x and y
+  - Code challenge
+- CSS Float
+  - Float
+  - Clear or clearfix
+  - Float example
+  - Code challenge
+- CSS Inline-block
+  - Inline-block
+  - Code challenge
+- CSS Align
+  - Centre align
+  - horizontal align
+  - vertical align
+  - code challenge
+- CSS Combinators
+  - Combinators
+  - Code challenge
+- CSS Pseudo-classes
+  - Pseudo-classes
+  - Interactive
+  - Structural
+  - Code challenge
+- CSS Pseudo-elements
+  - Pseudo-elements
+  - Text
+  - content
+  - Code challenge
+- CSS Opacity
+  - Opacity
+  - Code challenge
+- CSS Navigation Bars
+  - Navbar intro
+  - Vertical navbar
+  - Hprizontal navbar
+  - Code challenge
+- CSS Dropdowns
+  - Dropdowns
+  - Advanced Dropdowns
+  - Code challenge
+- CSS Image Gallery
+  - Image gallery
+  - Code challenge
+- CSS Image Sprites
+  - Image Sprites
+  - Code challenge
+- CSS Attribute Selectors
+  - Attribute Selectors
+  - Advanced Attribute Selectors
+  - Code challenge
+- CSS Forms
+  - Style forms
+  - Style inputs
+  - Input focus/icon
+  - Other form element
+  - Code challenge
+- CSS Counters
+  - Counters
+  - Nested counters
+  - Code challenge
+- CSS Units
+  - Units
+  - Absolute units
+  - Relative units
+  - Code challenge
+- CSS Inheritance
+  - Inheritance
+  - Code challenge
+- CSS Specificity
+  - Specificity
+  - Specificity hierarchy
+  - Code challenge
+- CSS !important
+  - !important
+  - Code challenge
+- CSS Math Functions
+  - Math functions
+  - Code challenge
+- CSS Optimization
+  - Optimization
+  - Code challenge
+- CSS Accessibility
+  - Accessibility
+  - Code challenge
+- CSS Website Layout
+  - Website Layout
+  - Code challenge
+
+## CSS Advanced
+
+- CSS Rounded Corners
+  - Rounded Corners
+  - Code challenge
+- CSS Border Images
+  - Border Images
+  - Code challenge
+- CSS Backgrounds
+  - Multiple backgrounds
+  - Background size
+  - Background orgin
+  - Background flip
+  - Code challenge
+- CSS Colors
+  - Colors
+  - Color keyword
+  - Code challenge
+- CSS Gradients
+  - Linear gradient
+  - Radial gradient
+  - Conic gradient
+  - Code challenge
+- CSS Shadows
+  - Text shadow
+  - Box shadow
+  - Code challenge
+- CSS Text Effects
+  - Text Effects
+  - Code challenge
+- CSS Custom Fonts
+  - Custom fonts
+  - Code challenge
+- CSS 2D Transforms
+  - Translate / rotate
+  - Scale
+  - Skew/matrix
+  - Code challenge
+- CSS 3D Transforms
+  - 3D Transforms
+  - Code challenge
+- CSS Transitions
+  - Transitions
+  - Transition timing
+  - Code challenge
+- CSS Animations
+  - Animation timing
+  - Animation properties
+  - Code challenge
+- CSS Tooltips
+  - Tooltips
+  - Tooltips arrows
+  - Code challenge
+- CSS Image Styling
+  - Image Styling
+  - Image effects
+  - Hover overlays
+  - Code challenge
+- CSS Image Modal
+  - Image Modal
+  - Code challenge
+- CSS Image Centering
+  - Image Centering
+  - Code challenge
+- CSS Image Filters
+  - Image Filters
+  - Code challenges
+- CSS Image Shapes
+  - Image Shapes
+  - Code challenge
+- CSS object-fit
+  - object-fit
+  - code challenge
+- CSS object-position
+  - object-position
+  - code challenge
+- CSS Masking
+  - Masking-PNG
+  - Masking-Gradient
+  - Masking-svg
+  - Code challenge
+- CSS Buttons
+  - Styling buttons
+  - Hover effects
+  - Button groups
+  - Code challenge
+- CSS Pagination
+  - Pagination
+  - Pagination styles
+  - code challenge
+- CSS Multiple Columns
+  - Multiple Columns
+  - Multiple Columns rules
+  - Code challenge
+- CSS User Interface
+  - User interface
+  - Code challenge
+- CSS Variables
+  - The var() function
+  - Overriding varibles
+  - Variables and javascript
+  - Variables in MQ
+  - Code challenge
+- CSS @property
+  - @property
+  - Coding challenge
+- CSS Box Sizing
+  - Box Sizing
+  - Code challenge
+- CSS Media Queries
+  - Media Queries
+  - MQ examples
+  - Code challenge
+
+## CSS Flexbox
+
+- Flexbox Intro
+  - Flexbox Intro
+  - Code challenge
+- Flex Container
+  - Flexbox Container
+  - Flexbox justify content
+  - Flexbox align items
+  - Code challenge
+- Flex Responsive
+  - Flex Responsive
+  - Code challenge
+
+## CSS Grid
+
+- Grid Intro
+  - Grid Intro
+  - Code challenge
+- Grid Container
+  - Grid container
+  - Grid gaps
+  - Grid align
+  - Code challenge
+- Grid Items
+  - Grid Items
+  - Grid Item named
+  - Grid Items align
+  - Grid Item order
+  - Code challenge
+- Grid 12-column Layout
+  - 12-column Layout
+  - Code challenge
+- CSS @supports
+  - @supports
+  - Code challenge
+
+## CSS Responsive
+
+- RWD Intro
+  - RWD Intro
+  - Code challenge
+- RWD Viewport
+  - RWD Viewport
+  - Code challenge
+- RWD Grid View
+  - RWD Grid View
+  - Code challenge
+- RWD Media Queries
+  - RWD Media Queries
+  - Code challenge
+- RWD Images
+  - RWD Images
+  - Code challenge
+- RWD Videos
+  - RWD Videos
+  - Code challenge
+- RWD Frameworks
+- RWD Templates
+
+## CSS SASS
+
+- SASS Tutorial
+
+## CSS Examples
+
+- CSS Templates
+- CSS Examples
+- CSS Editor
+- CSS Snippets
+- CSS Quiz
+- CSS Exercises
+- CSS Code Challenges
+- CSS Website
+- CSS Syllabus
+- CSS Study Plan
+- CSS Interview Prep
+- CSS Bootcamp
+- CSS Certificate
+
+## CSS References
+
+- CSS Reference
+- CSS Selectors
+- CSS Combinators
+- CSS Pseudo-classes
+- CSS Pseudo-elements
+- CSS At-rules
+- CSS Functions
+- CSS Reference Aural
+- CSS Web Safe Fonts
+- CSS Animatable
+- CSS Units
+- CSS PX-EM Converter
+- CSS Colors
+- CSS Color Values
+- CSS Default Values
+- CSS Browser Support

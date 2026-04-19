@@ -1,0 +1,218 @@
+[
+  {
+    "title": "jQuery Tutorial",
+    "items": [
+      {
+        "title": "jQuery HOME",
+        "key": "index"
+      },
+      {
+        "title": "jQuery Intro",
+        "key": "intro"
+      },
+      {
+        "title": "jQuery Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "jQuery Syntax",
+        "key": "syntax"
+      },
+      {
+        "title": "jQuery Selectors",
+        "key": "selectors"
+      },
+      {
+        "title": "jQuery Events",
+        "key": "events"
+      }
+    ]
+  },
+  {
+    "title": "jQuery Effects",
+    "items": [
+      {
+        "title": "jQuery Hide/Show",
+        "key": "hide-show"
+      },
+      {
+        "title": "jQuery Fade",
+        "key": "fade"
+      },
+      {
+        "title": "jQuery Slide",
+        "key": "slide"
+      },
+      {
+        "title": "jQuery Animate",
+        "key": "animate"
+      },
+      {
+        "title": "jQuery stop()",
+        "key": "stop"
+      },
+      {
+        "title": "jQuery Callback",
+        "key": "callback"
+      },
+      {
+        "title": "jQuery Chaining",
+        "key": "chaining"
+      }
+    ]
+  },
+  {
+    "title": "jQuery HTML",
+    "items": [
+      {
+        "title": "jQuery Get",
+        "key": "get"
+      },
+      {
+        "title": "jQuery Set",
+        "key": "set"
+      },
+      {
+        "title": "jQuery Add",
+        "key": "add"
+      },
+      {
+        "title": "jQuery Remove",
+        "key": "remove"
+      },
+      {
+        "title": "jQuery CSS Classes",
+        "key": "css-classes"
+      },
+      {
+        "title": "jQuery css()",
+        "key": "css"
+      },
+      {
+        "title": "jQuery Dimensions",
+        "key": "dimensions"
+      }
+    ]
+  },
+  {
+    "title": "jQuery Traversing",
+    "items": [
+      {
+        "title": "jQuery Ancestors",
+        "key": "ancestors"
+      },
+      {
+        "title": "jQuery Descendants",
+        "key": "descendants"
+      },
+      {
+        "title": "jQuery Siblings",
+        "key": "siblings"
+      },
+      {
+        "title": "jQuery Filtering",
+        "key": "filtering"
+      }
+    ]
+  },
+  {
+    "title": "jQuery AJAX",
+    "items": [
+      {
+        "title": "jQuery AJAX Intro",
+        "key": "ajax-intro"
+      },
+      {
+        "title": "jQuery Load",
+        "key": "load"
+      },
+      {
+        "title": "jQuery Get/Post",
+        "key": "get-post"
+      }
+    ]
+  },
+  {
+    "title": "jQuery Misc",
+    "items": [
+      {
+        "title": "jQuery noConflict()",
+        "key": "noconflict"
+      },
+      {
+        "title": "jQuery Filters",
+        "key": "filters"
+      }
+    ]
+  },
+  {
+    "title": "jQuery Examples",
+    "items": [
+      {
+        "title": "jQuery Editor",
+        "key": "editor"
+      },
+      {
+        "title": "jQuery Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "jQuery Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "jQuery Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "jQuery Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "jQuery Certificate",
+        "key": "certificate"
+      }
+    ]
+  },
+  {
+    "title": "jQuery References",
+    "items": [
+      {
+        "title": "jQuery Overview",
+        "key": "overview"
+      },
+      {
+        "title": "jQuery Selectors",
+        "key": "selectors-2"
+      },
+      {
+        "title": "jQuery Events",
+        "key": "events-2"
+      },
+      {
+        "title": "jQuery Effects",
+        "key": "effects"
+      },
+      {
+        "title": "jQuery HTML/CSS",
+        "key": "html-css"
+      },
+      {
+        "title": "jQuery Traversing",
+        "key": "traversing"
+      },
+      {
+        "title": "jQuery AJAX",
+        "key": "ajax"
+      },
+      {
+        "title": "jQuery Misc",
+        "key": "misc"
+      },
+      {
+        "title": "jQuery Properties",
+        "key": "properties"
+      }
+    ]
+  }
+]

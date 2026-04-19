@@ -1,0 +1,1796 @@
+[
+  {
+    "title": "CSS Tutorial",
+    "items": [
+      {
+        "title": "CSS HOME",
+        "key": "index"
+      },
+      {
+        "title": "CSS Introduction",
+        "key": "introduction"
+      },
+      {
+        "title": "CSS Syntax",
+        "key": "syntax"
+      },
+      {
+        "title": "CSS Selectors",
+        "key": "selectors",
+        "children": [
+          {
+            "title": "Selectors",
+            "key": "selectors-2"
+          },
+          {
+            "title": "Grouping selectors",
+            "key": "grouping-selectors"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge"
+          }
+        ]
+      },
+      {
+        "title": "CSS How To",
+        "key": "how-to",
+        "children": [
+          {
+            "title": "Add external css",
+            "key": "add-external-css"
+          },
+          {
+            "title": "Add internal css",
+            "key": "add-internal-css"
+          },
+          {
+            "title": "Add inline style",
+            "key": "add-inline-style"
+          },
+          {
+            "title": "Multiple style sheets",
+            "key": "multiple-style-sheets"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-2"
+          }
+        ]
+      },
+      {
+        "title": "CSS Comments",
+        "key": "comments"
+      },
+      {
+        "title": "CSS Errors",
+        "key": "errors"
+      },
+      {
+        "title": "CSS Colors",
+        "key": "colors",
+        "children": [
+          {
+            "title": "Colors",
+            "key": "colors-2"
+          },
+          {
+            "title": "Rgb",
+            "key": "rgb"
+          },
+          {
+            "title": "Hex",
+            "key": "hex"
+          },
+          {
+            "title": "Hsl",
+            "key": "hsl"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-3"
+          }
+        ]
+      },
+      {
+        "title": "CSS Backgrounds",
+        "key": "backgrounds",
+        "children": [
+          {
+            "title": "Background color",
+            "key": "background-color"
+          },
+          {
+            "title": "Background image",
+            "key": "background-image"
+          },
+          {
+            "title": "Background repeat",
+            "key": "background-repeat"
+          },
+          {
+            "title": "Background attachment",
+            "key": "background-attachment"
+          },
+          {
+            "title": "Background shorthand",
+            "key": "background-shorthand"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-4"
+          }
+        ]
+      },
+      {
+        "title": "CSS Borders",
+        "key": "borders",
+        "children": [
+          {
+            "title": "Border style",
+            "key": "border-style"
+          },
+          {
+            "title": "Border color",
+            "key": "border-color"
+          },
+          {
+            "title": "Border width",
+            "key": "border-width"
+          },
+          {
+            "title": "Border sides",
+            "key": "border-sides"
+          },
+          {
+            "title": "Border shorthand",
+            "key": "border-shorthand"
+          },
+          {
+            "title": "Rounded Borders",
+            "key": "rounded-borders"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-5"
+          }
+        ]
+      },
+      {
+        "title": "CSS Margins",
+        "key": "margins",
+        "children": [
+          {
+            "title": "Margins",
+            "key": "margins-2"
+          },
+          {
+            "title": "Margin collapse",
+            "key": "margin-collapse"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-6"
+          }
+        ]
+      },
+      {
+        "title": "CSS Padding",
+        "key": "padding",
+        "children": [
+          {
+            "title": "Padding",
+            "key": "padding-2"
+          },
+          {
+            "title": "Padding-box-sizing",
+            "key": "padding-box-sizing"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-7"
+          }
+        ]
+      },
+      {
+        "title": "CSS Height / Width",
+        "key": "height-width",
+        "children": [
+          {
+            "title": "Height / Width",
+            "key": "height-width-2"
+          },
+          {
+            "title": "Min\\max",
+            "key": "min-max"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-8"
+          }
+        ]
+      },
+      {
+        "title": "CSS Box Model",
+        "key": "box-model",
+        "children": [
+          {
+            "title": "Box model",
+            "key": "box-model-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-9"
+          }
+        ]
+      },
+      {
+        "title": "CSS Outline",
+        "key": "outline",
+        "children": [
+          {
+            "title": "Outline style",
+            "key": "outline-style"
+          },
+          {
+            "title": "Outline width",
+            "key": "outline-width"
+          },
+          {
+            "title": "Outline color",
+            "key": "outline-color"
+          },
+          {
+            "title": "Outline shorthand",
+            "key": "outline-shorthand"
+          },
+          {
+            "title": "Outline offset",
+            "key": "outline-offset"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-10"
+          }
+        ]
+      },
+      {
+        "title": "CSS Text",
+        "key": "text",
+        "children": [
+          {
+            "title": "Text color",
+            "key": "text-color"
+          },
+          {
+            "title": "Text alignment",
+            "key": "text-alignment"
+          },
+          {
+            "title": "Text decoration",
+            "key": "text-decoration"
+          },
+          {
+            "title": "Text decoration style",
+            "key": "text-decoration-style"
+          },
+          {
+            "title": "Text transformation",
+            "key": "text-transformation"
+          },
+          {
+            "title": "Text spacing",
+            "key": "text-spacing"
+          },
+          {
+            "title": "Text shadow",
+            "key": "text-shadow"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-11"
+          }
+        ]
+      },
+      {
+        "title": "CSS Fonts",
+        "key": "fonts",
+        "children": [
+          {
+            "title": "Font family",
+            "key": "font-family"
+          },
+          {
+            "title": "Font web safe",
+            "key": "font-web-safe"
+          },
+          {
+            "title": "Font fallback",
+            "key": "font-fallback"
+          },
+          {
+            "title": "Font style",
+            "key": "font-style"
+          },
+          {
+            "title": "Font size",
+            "key": "font-size"
+          },
+          {
+            "title": "Font google",
+            "key": "font-google"
+          },
+          {
+            "title": "Font pairings",
+            "key": "font-pairings"
+          },
+          {
+            "title": "Font shorthand",
+            "key": "font-shorthand"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-12"
+          }
+        ]
+      },
+      {
+        "title": "CSS Icons",
+        "key": "icons",
+        "children": [
+          {
+            "title": "Icons:font Awesome",
+            "key": "icons-font-awesome"
+          },
+          {
+            "title": "Icons:bootstrap",
+            "key": "icons-bootstrap"
+          },
+          {
+            "title": "Icons:google",
+            "key": "icons-google"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-13"
+          }
+        ]
+      },
+      {
+        "title": "CSS Links",
+        "key": "links",
+        "children": [
+          {
+            "title": "Styling links",
+            "key": "styling-links"
+          },
+          {
+            "title": "Link buttons",
+            "key": "link-buttons"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-14"
+          }
+        ]
+      },
+      {
+        "title": "CSS Lists",
+        "key": "lists",
+        "children": [
+          {
+            "title": "Styling lists",
+            "key": "styling-lists"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-15"
+          }
+        ]
+      },
+      {
+        "title": "CSS Tables",
+        "key": "tables",
+        "children": [
+          {
+            "title": "Table border",
+            "key": "table-border"
+          },
+          {
+            "title": "Table size",
+            "key": "table-size"
+          },
+          {
+            "title": "Table alignment",
+            "key": "table-alignment"
+          },
+          {
+            "title": "Table styling",
+            "key": "table-styling"
+          },
+          {
+            "title": "Table responsive",
+            "key": "table-responsive"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-16"
+          }
+        ]
+      },
+      {
+        "title": "CSS Display",
+        "key": "display",
+        "children": [
+          {
+            "title": "Display",
+            "key": "display-2"
+          },
+          {
+            "title": "Visibility or hide",
+            "key": "visibility-or-hide"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-17"
+          }
+        ]
+      },
+      {
+        "title": "CSS Max-width",
+        "key": "max-width",
+        "children": [
+          {
+            "title": "Max-width",
+            "key": "max-width-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-18"
+          }
+        ]
+      },
+      {
+        "title": "CSS Position",
+        "key": "position",
+        "children": [
+          {
+            "title": "Static/relative positions",
+            "key": "static-relative-positions"
+          },
+          {
+            "title": "Fixed/Absolute positions",
+            "key": "fixed-absolute-positions"
+          },
+          {
+            "title": "Sticky positions",
+            "key": "sticky-positions"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-19"
+          }
+        ]
+      },
+      {
+        "title": "CSS Position Offsets",
+        "key": "position-offsets",
+        "children": [
+          {
+            "title": "Offset",
+            "key": "offset"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-20"
+          }
+        ]
+      },
+      {
+        "title": "CSS Z-index",
+        "key": "z-index",
+        "children": [
+          {
+            "title": "z-index",
+            "key": "z-index-2"
+          },
+          {
+            "title": "code challenge",
+            "key": "code-challenge-21"
+          }
+        ]
+      },
+      {
+        "title": "CSS Overflow",
+        "key": "overflow",
+        "children": [
+          {
+            "title": "Overflow",
+            "key": "overflow-2"
+          },
+          {
+            "title": "Overflow x and y",
+            "key": "overflow-x-and-y"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-22"
+          }
+        ]
+      },
+      {
+        "title": "CSS Float",
+        "key": "float",
+        "children": [
+          {
+            "title": "Float",
+            "key": "float-2"
+          },
+          {
+            "title": "Clear or clearfix",
+            "key": "clear-or-clearfix"
+          },
+          {
+            "title": "Float example",
+            "key": "float-example"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-23"
+          }
+        ]
+      },
+      {
+        "title": "CSS Inline-block",
+        "key": "inline-block",
+        "children": [
+          {
+            "title": "Inline-block",
+            "key": "inline-block-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-24"
+          }
+        ]
+      },
+      {
+        "title": "CSS Align",
+        "key": "align",
+        "children": [
+          {
+            "title": "Centre align",
+            "key": "centre-align"
+          },
+          {
+            "title": "horizontal align",
+            "key": "horizontal-align"
+          },
+          {
+            "title": "vertical align",
+            "key": "vertical-align"
+          },
+          {
+            "title": "code challenge",
+            "key": "code-challenge-25"
+          }
+        ]
+      },
+      {
+        "title": "CSS Combinators",
+        "key": "combinators",
+        "children": [
+          {
+            "title": "Combinators",
+            "key": "combinators-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-26"
+          }
+        ]
+      },
+      {
+        "title": "CSS Pseudo-classes",
+        "key": "pseudo-classes",
+        "children": [
+          {
+            "title": "Pseudo-classes",
+            "key": "pseudo-classes-2"
+          },
+          {
+            "title": "Interactive",
+            "key": "interactive"
+          },
+          {
+            "title": "Structural",
+            "key": "structural"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-27"
+          }
+        ]
+      },
+      {
+        "title": "CSS Pseudo-elements",
+        "key": "pseudo-elements",
+        "children": [
+          {
+            "title": "Pseudo-elements",
+            "key": "pseudo-elements-2"
+          },
+          {
+            "title": "Text",
+            "key": "text-2"
+          },
+          {
+            "title": "content",
+            "key": "content"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-28"
+          }
+        ]
+      },
+      {
+        "title": "CSS Opacity",
+        "key": "opacity",
+        "children": [
+          {
+            "title": "Opacity",
+            "key": "opacity-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-29"
+          }
+        ]
+      },
+      {
+        "title": "CSS Navigation Bars",
+        "key": "navigation-bars",
+        "children": [
+          {
+            "title": "Navbar intro",
+            "key": "navbar-intro"
+          },
+          {
+            "title": "Vertical navbar",
+            "key": "vertical-navbar"
+          },
+          {
+            "title": "Hprizontal navbar",
+            "key": "hprizontal-navbar"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-30"
+          }
+        ]
+      },
+      {
+        "title": "CSS Dropdowns",
+        "key": "dropdowns",
+        "children": [
+          {
+            "title": "Dropdowns",
+            "key": "dropdowns-2"
+          },
+          {
+            "title": "Advanced Dropdowns",
+            "key": "advanced-dropdowns"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-31"
+          }
+        ]
+      },
+      {
+        "title": "CSS Image Gallery",
+        "key": "image-gallery",
+        "children": [
+          {
+            "title": "Image gallery",
+            "key": "image-gallery-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-32"
+          }
+        ]
+      },
+      {
+        "title": "CSS Image Sprites",
+        "key": "image-sprites",
+        "children": [
+          {
+            "title": "Image Sprites",
+            "key": "image-sprites-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-33"
+          }
+        ]
+      },
+      {
+        "title": "CSS Attribute Selectors",
+        "key": "attribute-selectors",
+        "children": [
+          {
+            "title": "Attribute Selectors",
+            "key": "attribute-selectors-2"
+          },
+          {
+            "title": "Advanced Attribute Selectors",
+            "key": "advanced-attribute-selectors"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-34"
+          }
+        ]
+      },
+      {
+        "title": "CSS Forms",
+        "key": "forms",
+        "children": [
+          {
+            "title": "Style forms",
+            "key": "style-forms"
+          },
+          {
+            "title": "Style inputs",
+            "key": "style-inputs"
+          },
+          {
+            "title": "Input focus/icon",
+            "key": "input-focus-icon"
+          },
+          {
+            "title": "Other form element",
+            "key": "other-form-element"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-35"
+          }
+        ]
+      },
+      {
+        "title": "CSS Counters",
+        "key": "counters",
+        "children": [
+          {
+            "title": "Counters",
+            "key": "counters-2"
+          },
+          {
+            "title": "Nested counters",
+            "key": "nested-counters"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-36"
+          }
+        ]
+      },
+      {
+        "title": "CSS Units",
+        "key": "units",
+        "children": [
+          {
+            "title": "Units",
+            "key": "units-2"
+          },
+          {
+            "title": "Absolute units",
+            "key": "absolute-units"
+          },
+          {
+            "title": "Relative units",
+            "key": "relative-units"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-37"
+          }
+        ]
+      },
+      {
+        "title": "CSS Inheritance",
+        "key": "inheritance",
+        "children": [
+          {
+            "title": "Inheritance",
+            "key": "inheritance-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-38"
+          }
+        ]
+      },
+      {
+        "title": "CSS Specificity",
+        "key": "specificity",
+        "children": [
+          {
+            "title": "Specificity",
+            "key": "specificity-2"
+          },
+          {
+            "title": "Specificity hierarchy",
+            "key": "specificity-hierarchy"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-39"
+          }
+        ]
+      },
+      {
+        "title": "CSS !important",
+        "key": "important",
+        "children": [
+          {
+            "title": "!important",
+            "key": "important-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-40"
+          }
+        ]
+      },
+      {
+        "title": "CSS Math Functions",
+        "key": "math-functions",
+        "children": [
+          {
+            "title": "Math functions",
+            "key": "math-functions-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-41"
+          }
+        ]
+      },
+      {
+        "title": "CSS Optimization",
+        "key": "optimization",
+        "children": [
+          {
+            "title": "Optimization",
+            "key": "optimization-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-42"
+          }
+        ]
+      },
+      {
+        "title": "CSS Accessibility",
+        "key": "accessibility",
+        "children": [
+          {
+            "title": "Accessibility",
+            "key": "accessibility-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-43"
+          }
+        ]
+      },
+      {
+        "title": "CSS Website Layout",
+        "key": "website-layout",
+        "children": [
+          {
+            "title": "Website Layout",
+            "key": "website-layout-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-44"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CSS Advanced",
+    "items": [
+      {
+        "title": "CSS Rounded Corners",
+        "key": "rounded-corners",
+        "children": [
+          {
+            "title": "Rounded Corners",
+            "key": "rounded-corners-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-45"
+          }
+        ]
+      },
+      {
+        "title": "CSS Border Images",
+        "key": "border-images",
+        "children": [
+          {
+            "title": "Border Images",
+            "key": "border-images-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-46"
+          }
+        ]
+      },
+      {
+        "title": "CSS Backgrounds",
+        "key": "backgrounds-2",
+        "children": [
+          {
+            "title": "Multiple backgrounds",
+            "key": "multiple-backgrounds"
+          },
+          {
+            "title": "Background size",
+            "key": "background-size"
+          },
+          {
+            "title": "Background orgin",
+            "key": "background-orgin"
+          },
+          {
+            "title": "Background flip",
+            "key": "background-flip"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-47"
+          }
+        ]
+      },
+      {
+        "title": "CSS Colors",
+        "key": "colors-3",
+        "children": [
+          {
+            "title": "Colors",
+            "key": "colors-4"
+          },
+          {
+            "title": "Color keyword",
+            "key": "color-keyword"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-48"
+          }
+        ]
+      },
+      {
+        "title": "CSS Gradients",
+        "key": "gradients",
+        "children": [
+          {
+            "title": "Linear gradient",
+            "key": "linear-gradient"
+          },
+          {
+            "title": "Radial gradient",
+            "key": "radial-gradient"
+          },
+          {
+            "title": "Conic gradient",
+            "key": "conic-gradient"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-49"
+          }
+        ]
+      },
+      {
+        "title": "CSS Shadows",
+        "key": "shadows",
+        "children": [
+          {
+            "title": "Text shadow",
+            "key": "text-shadow-2"
+          },
+          {
+            "title": "Box shadow",
+            "key": "box-shadow"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-50"
+          }
+        ]
+      },
+      {
+        "title": "CSS Text Effects",
+        "key": "text-effects",
+        "children": [
+          {
+            "title": "Text Effects",
+            "key": "text-effects-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-51"
+          }
+        ]
+      },
+      {
+        "title": "CSS Custom Fonts",
+        "key": "custom-fonts",
+        "children": [
+          {
+            "title": "Custom fonts",
+            "key": "custom-fonts-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-52"
+          }
+        ]
+      },
+      {
+        "title": "CSS 2D Transforms",
+        "key": "2d-transforms",
+        "children": [
+          {
+            "title": "Translate / rotate",
+            "key": "translate-rotate"
+          },
+          {
+            "title": "Scale",
+            "key": "scale"
+          },
+          {
+            "title": "Skew/matrix",
+            "key": "skew-matrix"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-53"
+          }
+        ]
+      },
+      {
+        "title": "CSS 3D Transforms",
+        "key": "3d-transforms",
+        "children": [
+          {
+            "title": "3D Transforms",
+            "key": "3d-transforms-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-54"
+          }
+        ]
+      },
+      {
+        "title": "CSS Transitions",
+        "key": "transitions",
+        "children": [
+          {
+            "title": "Transitions",
+            "key": "transitions-2"
+          },
+          {
+            "title": "Transition timing",
+            "key": "transition-timing"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-55"
+          }
+        ]
+      },
+      {
+        "title": "CSS Animations",
+        "key": "animations",
+        "children": [
+          {
+            "title": "Animation timing",
+            "key": "animation-timing"
+          },
+          {
+            "title": "Animation properties",
+            "key": "animation-properties"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-56"
+          }
+        ]
+      },
+      {
+        "title": "CSS Tooltips",
+        "key": "tooltips",
+        "children": [
+          {
+            "title": "Tooltips",
+            "key": "tooltips-2"
+          },
+          {
+            "title": "Tooltips arrows",
+            "key": "tooltips-arrows"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-57"
+          }
+        ]
+      },
+      {
+        "title": "CSS Image Styling",
+        "key": "image-styling",
+        "children": [
+          {
+            "title": "Image Styling",
+            "key": "image-styling-2"
+          },
+          {
+            "title": "Image effects",
+            "key": "image-effects"
+          },
+          {
+            "title": "Hover overlays",
+            "key": "hover-overlays"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-58"
+          }
+        ]
+      },
+      {
+        "title": "CSS Image Modal",
+        "key": "image-modal",
+        "children": [
+          {
+            "title": "Image Modal",
+            "key": "image-modal-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-59"
+          }
+        ]
+      },
+      {
+        "title": "CSS Image Centering",
+        "key": "image-centering",
+        "children": [
+          {
+            "title": "Image Centering",
+            "key": "image-centering-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-60"
+          }
+        ]
+      },
+      {
+        "title": "CSS Image Filters",
+        "key": "image-filters",
+        "children": [
+          {
+            "title": "Image Filters",
+            "key": "image-filters-2"
+          },
+          {
+            "title": "Code challenges",
+            "key": "code-challenges"
+          }
+        ]
+      },
+      {
+        "title": "CSS Image Shapes",
+        "key": "image-shapes",
+        "children": [
+          {
+            "title": "Image Shapes",
+            "key": "image-shapes-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-61"
+          }
+        ]
+      },
+      {
+        "title": "CSS object-fit",
+        "key": "object-fit",
+        "children": [
+          {
+            "title": "object-fit",
+            "key": "object-fit-2"
+          },
+          {
+            "title": "code challenge",
+            "key": "code-challenge-62"
+          }
+        ]
+      },
+      {
+        "title": "CSS object-position",
+        "key": "object-position",
+        "children": [
+          {
+            "title": "object-position",
+            "key": "object-position-2"
+          },
+          {
+            "title": "code challenge",
+            "key": "code-challenge-63"
+          }
+        ]
+      },
+      {
+        "title": "CSS Masking",
+        "key": "masking",
+        "children": [
+          {
+            "title": "Masking-PNG",
+            "key": "masking-png"
+          },
+          {
+            "title": "Masking-Gradient",
+            "key": "masking-gradient"
+          },
+          {
+            "title": "Masking-svg",
+            "key": "masking-svg"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-64"
+          }
+        ]
+      },
+      {
+        "title": "CSS Buttons",
+        "key": "buttons",
+        "children": [
+          {
+            "title": "Styling buttons",
+            "key": "styling-buttons"
+          },
+          {
+            "title": "Hover effects",
+            "key": "hover-effects"
+          },
+          {
+            "title": "Button groups",
+            "key": "button-groups"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-65"
+          }
+        ]
+      },
+      {
+        "title": "CSS Pagination",
+        "key": "pagination",
+        "children": [
+          {
+            "title": "Pagination",
+            "key": "pagination-2"
+          },
+          {
+            "title": "Pagination styles",
+            "key": "pagination-styles"
+          },
+          {
+            "title": "code challenge",
+            "key": "code-challenge-66"
+          }
+        ]
+      },
+      {
+        "title": "CSS Multiple Columns",
+        "key": "multiple-columns",
+        "children": [
+          {
+            "title": "Multiple Columns",
+            "key": "multiple-columns-2"
+          },
+          {
+            "title": "Multiple Columns rules",
+            "key": "multiple-columns-rules"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-67"
+          }
+        ]
+      },
+      {
+        "title": "CSS User Interface",
+        "key": "user-interface",
+        "children": [
+          {
+            "title": "User interface",
+            "key": "user-interface-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-68"
+          }
+        ]
+      },
+      {
+        "title": "CSS Variables",
+        "key": "variables",
+        "children": [
+          {
+            "title": "The var() function",
+            "key": "the-var-function"
+          },
+          {
+            "title": "Overriding varibles",
+            "key": "overriding-varibles"
+          },
+          {
+            "title": "Variables and javascript",
+            "key": "variables-and-javascript"
+          },
+          {
+            "title": "Variables in MQ",
+            "key": "variables-in-mq"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-69"
+          }
+        ]
+      },
+      {
+        "title": "CSS @property",
+        "key": "property",
+        "children": [
+          {
+            "title": "@property",
+            "key": "property-2"
+          },
+          {
+            "title": "Coding challenge",
+            "key": "coding-challenge"
+          }
+        ]
+      },
+      {
+        "title": "CSS Box Sizing",
+        "key": "box-sizing",
+        "children": [
+          {
+            "title": "Box Sizing",
+            "key": "box-sizing-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-70"
+          }
+        ]
+      },
+      {
+        "title": "CSS Media Queries",
+        "key": "media-queries",
+        "children": [
+          {
+            "title": "Media Queries",
+            "key": "media-queries-2"
+          },
+          {
+            "title": "MQ examples",
+            "key": "mq-examples"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-71"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CSS Flexbox",
+    "items": [
+      {
+        "title": "Flexbox Intro",
+        "key": "flexbox-intro",
+        "children": [
+          {
+            "title": "Flexbox Intro",
+            "key": "flexbox-intro-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-72"
+          }
+        ]
+      },
+      {
+        "title": "Flex Container",
+        "key": "flex-container",
+        "children": [
+          {
+            "title": "Flexbox Container",
+            "key": "flexbox-container"
+          },
+          {
+            "title": "Flexbox justify content",
+            "key": "flexbox-justify-content"
+          },
+          {
+            "title": "Flexbox align items",
+            "key": "flexbox-align-items"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-73"
+          }
+        ]
+      },
+      {
+        "title": "Flex Responsive",
+        "key": "flex-responsive",
+        "children": [
+          {
+            "title": "Flex Responsive",
+            "key": "flex-responsive-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-74"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CSS Grid",
+    "items": [
+      {
+        "title": "Grid Intro",
+        "key": "grid-intro",
+        "children": [
+          {
+            "title": "Grid Intro",
+            "key": "grid-intro-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-75"
+          }
+        ]
+      },
+      {
+        "title": "Grid Container",
+        "key": "grid-container",
+        "children": [
+          {
+            "title": "Grid container",
+            "key": "grid-container-2"
+          },
+          {
+            "title": "Grid gaps",
+            "key": "grid-gaps"
+          },
+          {
+            "title": "Grid align",
+            "key": "grid-align"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-76"
+          }
+        ]
+      },
+      {
+        "title": "Grid Items",
+        "key": "grid-items",
+        "children": [
+          {
+            "title": "Grid Items",
+            "key": "grid-items-2"
+          },
+          {
+            "title": "Grid Item named",
+            "key": "grid-item-named"
+          },
+          {
+            "title": "Grid Items align",
+            "key": "grid-items-align"
+          },
+          {
+            "title": "Grid Item order",
+            "key": "grid-item-order"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-77"
+          }
+        ]
+      },
+      {
+        "title": "Grid 12-column Layout",
+        "key": "grid-12-column-layout",
+        "children": [
+          {
+            "title": "12-column Layout",
+            "key": "12-column-layout"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-78"
+          }
+        ]
+      },
+      {
+        "title": "CSS @supports",
+        "key": "supports",
+        "children": [
+          {
+            "title": "@supports",
+            "key": "supports-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-79"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "CSS Responsive",
+    "items": [
+      {
+        "title": "RWD Intro",
+        "key": "rwd-intro",
+        "children": [
+          {
+            "title": "RWD Intro",
+            "key": "rwd-intro-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-80"
+          }
+        ]
+      },
+      {
+        "title": "RWD Viewport",
+        "key": "rwd-viewport",
+        "children": [
+          {
+            "title": "RWD Viewport",
+            "key": "rwd-viewport-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-81"
+          }
+        ]
+      },
+      {
+        "title": "RWD Grid View",
+        "key": "rwd-grid-view",
+        "children": [
+          {
+            "title": "RWD Grid View",
+            "key": "rwd-grid-view-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-82"
+          }
+        ]
+      },
+      {
+        "title": "RWD Media Queries",
+        "key": "rwd-media-queries",
+        "children": [
+          {
+            "title": "RWD Media Queries",
+            "key": "rwd-media-queries-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-83"
+          }
+        ]
+      },
+      {
+        "title": "RWD Images",
+        "key": "rwd-images",
+        "children": [
+          {
+            "title": "RWD Images",
+            "key": "rwd-images-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-84"
+          }
+        ]
+      },
+      {
+        "title": "RWD Videos",
+        "key": "rwd-videos",
+        "children": [
+          {
+            "title": "RWD Videos",
+            "key": "rwd-videos-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-85"
+          }
+        ]
+      },
+      {
+        "title": "RWD Frameworks",
+        "key": "rwd-frameworks"
+      },
+      {
+        "title": "RWD Templates",
+        "key": "rwd-templates"
+      }
+    ]
+  },
+  {
+    "title": "CSS SASS",
+    "items": [
+      {
+        "title": "SASS Tutorial",
+        "key": "sass-tutorial"
+      }
+    ]
+  },
+  {
+    "title": "CSS Examples",
+    "items": [
+      {
+        "title": "CSS Templates",
+        "key": "templates"
+      },
+      {
+        "title": "CSS Examples",
+        "key": "examples"
+      },
+      {
+        "title": "CSS Editor",
+        "key": "editor"
+      },
+      {
+        "title": "CSS Snippets",
+        "key": "snippets"
+      },
+      {
+        "title": "CSS Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "CSS Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "CSS Code Challenges",
+        "key": "code-challenges-2"
+      },
+      {
+        "title": "CSS Website",
+        "key": "website"
+      },
+      {
+        "title": "CSS Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "CSS Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "CSS Interview Prep",
+        "key": "interview-prep"
+      },
+      {
+        "title": "CSS Bootcamp",
+        "key": "bootcamp"
+      },
+      {
+        "title": "CSS Certificate",
+        "key": "certificate"
+      }
+    ]
+  },
+  {
+    "title": "CSS References",
+    "items": [
+      {
+        "title": "CSS Reference",
+        "key": "reference"
+      },
+      {
+        "title": "CSS Selectors",
+        "key": "selectors-3"
+      },
+      {
+        "title": "CSS Combinators",
+        "key": "combinators-3"
+      },
+      {
+        "title": "CSS Pseudo-classes",
+        "key": "pseudo-classes-3"
+      },
+      {
+        "title": "CSS Pseudo-elements",
+        "key": "pseudo-elements-3"
+      },
+      {
+        "title": "CSS At-rules",
+        "key": "at-rules"
+      },
+      {
+        "title": "CSS Functions",
+        "key": "functions"
+      },
+      {
+        "title": "CSS Reference Aural",
+        "key": "reference-aural"
+      },
+      {
+        "title": "CSS Web Safe Fonts",
+        "key": "web-safe-fonts"
+      },
+      {
+        "title": "CSS Animatable",
+        "key": "animatable"
+      },
+      {
+        "title": "CSS Units",
+        "key": "units-3"
+      },
+      {
+        "title": "CSS PX-EM Converter",
+        "key": "px-em-converter"
+      },
+      {
+        "title": "CSS Colors",
+        "key": "colors-5"
+      },
+      {
+        "title": "CSS Color Values",
+        "key": "color-values"
+      },
+      {
+        "title": "CSS Default Values",
+        "key": "default-values"
+      },
+      {
+        "title": "CSS Browser Support",
+        "key": "browser-support"
+      }
+    ]
+  }
+]

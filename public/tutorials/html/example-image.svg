@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Example tutorial image</title>
+  <desc id="desc">A placeholder illustration for HTML image lessons.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)" rx="24" />
+  <circle cx="148" cy="122" r="46" fill="#fbbf24" opacity="0.95" />
+  <path d="M60 286l122-116 90 74 72-56 128 98H60z" fill="#e2e8f0" opacity="0.95" />
+  <path d="M228 286l88-82 58 46 50-38 108 74H228z" fill="#94a3b8" opacity="0.95" />
+  <rect x="28" y="28" width="188" height="44" rx="12" fill="#ffffff" opacity="0.15" />
+  <text x="44" y="56" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">CodeForge Example Image</text>
+</svg>

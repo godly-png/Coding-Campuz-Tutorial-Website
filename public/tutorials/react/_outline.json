@@ -1,0 +1,273 @@
+[
+  {
+    "title": "React Tutorial",
+    "items": [
+      {
+        "title": "React Home",
+        "key": "index"
+      },
+      {
+        "title": "React Intro",
+        "key": "intro"
+      },
+      {
+        "title": "React Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "React First App",
+        "key": "first-app"
+      },
+      {
+        "title": "React Render HTML",
+        "key": "render-html"
+      },
+      {
+        "title": "React Upgrade",
+        "key": "upgrade"
+      },
+      {
+        "title": "React ES6",
+        "key": "es6",
+        "children": [
+          {
+            "title": "React ES6",
+            "key": "es6-2"
+          },
+          {
+            "title": "ES6 Classes",
+            "key": "es6-classes"
+          },
+          {
+            "title": "ES6 Arrow Functions",
+            "key": "es6-arrow-functions"
+          },
+          {
+            "title": "ES6 Variables",
+            "key": "es6-variables"
+          },
+          {
+            "title": "ES6 Array map()",
+            "key": "es6-array-map"
+          },
+          {
+            "title": "ES6 Destructuring",
+            "key": "es6-destructuring"
+          },
+          {
+            "title": "ES6 Spread Operator",
+            "key": "es6-spread-operator"
+          },
+          {
+            "title": "ES6 Modules",
+            "key": "es6-modules"
+          },
+          {
+            "title": "ES6 Ternary Operator",
+            "key": "es6-ternary-operator"
+          },
+          {
+            "title": "ES6 Template Strings",
+            "key": "es6-template-strings"
+          }
+        ]
+      },
+      {
+        "title": "React JSX Intro",
+        "key": "jsx-intro"
+      },
+      {
+        "title": "React JSX Expressions",
+        "key": "jsx-expressions"
+      },
+      {
+        "title": "React JSX Attributes",
+        "key": "jsx-attributes"
+      },
+      {
+        "title": "React JSX If Statements",
+        "key": "jsx-if-statements"
+      },
+      {
+        "title": "React Components",
+        "key": "components"
+      },
+      {
+        "title": "React Class",
+        "key": "class"
+      },
+      {
+        "title": "React Props",
+        "key": "props"
+      },
+      {
+        "title": "React Props Destructuring",
+        "key": "props-destructuring"
+      },
+      {
+        "title": "React Props Children",
+        "key": "props-children"
+      },
+      {
+        "title": "React Events",
+        "key": "events"
+      },
+      {
+        "title": "React Conditionals",
+        "key": "conditionals"
+      },
+      {
+        "title": "React Lists",
+        "key": "lists"
+      },
+      {
+        "title": "React Forms",
+        "key": "forms"
+      },
+      {
+        "title": "React Forms Submit",
+        "key": "forms-submit"
+      },
+      {
+        "title": "React Textarea",
+        "key": "textarea"
+      },
+      {
+        "title": "React Select",
+        "key": "select"
+      },
+      {
+        "title": "React Multiple Inputs",
+        "key": "multiple-inputs"
+      },
+      {
+        "title": "React Checkbox",
+        "key": "checkbox"
+      },
+      {
+        "title": "React Radio",
+        "key": "radio"
+      },
+      {
+        "title": "React Portals",
+        "key": "portals"
+      },
+      {
+        "title": "React Suspense",
+        "key": "suspense"
+      },
+      {
+        "title": "React CSS Styling",
+        "key": "css-styling"
+      },
+      {
+        "title": "React CSS Modules",
+        "key": "css-modules"
+      },
+      {
+        "title": "React CSS-in-JS",
+        "key": "css-in-js"
+      },
+      {
+        "title": "React Router",
+        "key": "router"
+      },
+      {
+        "title": "React Transitions",
+        "key": "transitions"
+      },
+      {
+        "title": "React Forward Ref",
+        "key": "forward-ref"
+      },
+      {
+        "title": "React HOC",
+        "key": "hoc"
+      },
+      {
+        "title": "React Sass",
+        "key": "sass"
+      },
+      {
+        "title": "React Hooks",
+        "key": "hooks"
+      },
+      {
+        "title": "What is Hooks?",
+        "key": "what-is-hooks"
+      },
+      {
+        "title": "React useState",
+        "key": "usestate"
+      },
+      {
+        "title": "React useEffect",
+        "key": "useeffect"
+      },
+      {
+        "title": "React useContext",
+        "key": "usecontext"
+      },
+      {
+        "title": "React useRef",
+        "key": "useref"
+      },
+      {
+        "title": "React useReducer",
+        "key": "usereducer"
+      },
+      {
+        "title": "React useCallback",
+        "key": "usecallback"
+      },
+      {
+        "title": "React useMemo",
+        "key": "usememo"
+      },
+      {
+        "title": "React Custom Hooks",
+        "key": "custom-hooks"
+      },
+      {
+        "title": "React Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "React Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "React Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "React Exercises",
+        "key": "exercises-2"
+      },
+      {
+        "title": "React Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "React Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "React Server",
+        "key": "server"
+      },
+      {
+        "title": "React Interview Prep",
+        "key": "interview-prep"
+      },
+      {
+        "title": "React Bootcamp",
+        "key": "bootcamp"
+      },
+      {
+        "title": "React Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

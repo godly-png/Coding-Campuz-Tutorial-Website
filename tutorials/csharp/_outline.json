@@ -1,0 +1,345 @@
+[
+  {
+    "title": "C# Tutorial",
+    "items": [
+      {
+        "title": "C# HOME",
+        "key": "index"
+      },
+      {
+        "title": "C# Intro",
+        "key": "intro"
+      },
+      {
+        "title": "C# Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "C# Syntax",
+        "key": "syntax"
+      },
+      {
+        "title": "C# Output",
+        "key": "output"
+      },
+      {
+        "title": "C# Comments",
+        "key": "comments"
+      },
+      {
+        "title": "C# Variables",
+        "key": "variables",
+        "children": [
+          {
+            "title": "Variables",
+            "key": "variables-2"
+          },
+          {
+            "title": "Constants",
+            "key": "constants"
+          },
+          {
+            "title": "Display Variables",
+            "key": "display-variables"
+          },
+          {
+            "title": "Multiple Variables",
+            "key": "multiple-variables"
+          },
+          {
+            "title": "Identifiers",
+            "key": "identifiers"
+          }
+        ]
+      },
+      {
+        "title": "C# Data Types",
+        "key": "data-types"
+      },
+      {
+        "title": "C# Type Casting",
+        "key": "type-casting"
+      },
+      {
+        "title": "C# User Input",
+        "key": "user-input"
+      },
+      {
+        "title": "C# Operators",
+        "key": "operators",
+        "children": [
+          {
+            "title": "Arithmetic",
+            "key": "arithmetic"
+          },
+          {
+            "title": "Assignment",
+            "key": "assignment"
+          },
+          {
+            "title": "Comparison",
+            "key": "comparison"
+          },
+          {
+            "title": "Logical",
+            "key": "logical"
+          }
+        ]
+      },
+      {
+        "title": "C# Math",
+        "key": "math"
+      },
+      {
+        "title": "C# Strings",
+        "key": "strings",
+        "children": [
+          {
+            "title": "Strings",
+            "key": "strings-2"
+          },
+          {
+            "title": "Concatenation",
+            "key": "concatenation"
+          },
+          {
+            "title": "Interpolation",
+            "key": "interpolation"
+          },
+          {
+            "title": "Access Strings",
+            "key": "access-strings"
+          },
+          {
+            "title": "Special Characters",
+            "key": "special-characters"
+          }
+        ]
+      },
+      {
+        "title": "C# Booleans",
+        "key": "booleans"
+      },
+      {
+        "title": "C# If...Else",
+        "key": "if-else",
+        "children": [
+          {
+            "title": "if",
+            "key": "if"
+          },
+          {
+            "title": "else",
+            "key": "else"
+          },
+          {
+            "title": "else if",
+            "key": "else-if"
+          },
+          {
+            "title": "Short hand if else",
+            "key": "short-hand-if-else"
+          }
+        ]
+      },
+      {
+        "title": "C# Switch",
+        "key": "switch"
+      },
+      {
+        "title": "C# While Loop",
+        "key": "while-loop"
+      },
+      {
+        "title": "C# For Loop",
+        "key": "for-loop",
+        "children": [
+          {
+            "title": "For loop",
+            "key": "for-loop-2"
+          },
+          {
+            "title": "Foreach loop",
+            "key": "foreach-loop"
+          }
+        ]
+      },
+      {
+        "title": "C# Break/Continue",
+        "key": "break-continue"
+      },
+      {
+        "title": "C# Arrays",
+        "key": "arrays",
+        "children": [
+          {
+            "title": "Arrays",
+            "key": "arrays-2"
+          },
+          {
+            "title": "Loop through an array",
+            "key": "loop-through-an-array"
+          },
+          {
+            "title": "Sort arrays",
+            "key": "sort-arrays"
+          },
+          {
+            "title": "Multidimensional arrays",
+            "key": "multidimensional-arrays"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "C# Methods",
+    "items": [
+      {
+        "title": "C# Method Parameters",
+        "key": "method-parameters",
+        "children": [
+          {
+            "title": "Parameters",
+            "key": "parameters"
+          },
+          {
+            "title": "Default Parameter",
+            "key": "default-parameter"
+          },
+          {
+            "title": "Return Values",
+            "key": "return-values"
+          },
+          {
+            "title": "Named Arguments",
+            "key": "named-arguments"
+          }
+        ]
+      },
+      {
+        "title": "C# Method Overloading",
+        "key": "method-overloading"
+      }
+    ]
+  },
+  {
+    "title": "C# Classes",
+    "items": [
+      {
+        "title": "C# OOP",
+        "key": "oop"
+      },
+      {
+        "title": "C# Classes/Objects",
+        "key": "classes-objects",
+        "children": [
+          {
+            "title": "Classes and Objects",
+            "key": "classes-and-objects"
+          },
+          {
+            "title": "Multiple Objects",
+            "key": "multiple-objects"
+          }
+        ]
+      },
+      {
+        "title": "C# Class Members",
+        "key": "class-members"
+      },
+      {
+        "title": "C# Constructors",
+        "key": "constructors"
+      },
+      {
+        "title": "C# Access Modifiers",
+        "key": "access-modifiers"
+      },
+      {
+        "title": "C# Properties",
+        "key": "properties"
+      },
+      {
+        "title": "C# Inheritance",
+        "key": "inheritance"
+      },
+      {
+        "title": "C# Polymorphism",
+        "key": "polymorphism"
+      },
+      {
+        "title": "C# Abstraction",
+        "key": "abstraction"
+      },
+      {
+        "title": "C# Interface",
+        "key": "interface",
+        "children": [
+          {
+            "title": "Interface",
+            "key": "interface-2"
+          },
+          {
+            "title": "Multiple Interface",
+            "key": "multiple-interface"
+          }
+        ]
+      },
+      {
+        "title": "C# Enums",
+        "key": "enums"
+      },
+      {
+        "title": "C# Files",
+        "key": "files"
+      },
+      {
+        "title": "C# Exceptions",
+        "key": "exceptions"
+      }
+    ]
+  },
+  {
+    "title": "C# How To",
+    "items": [
+      {
+        "title": "Add Two Numbers",
+        "key": "add-two-numbers"
+      }
+    ]
+  },
+  {
+    "title": "C# Examples",
+    "items": [
+      {
+        "title": "C# Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "C# Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "C# Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "C# Server",
+        "key": "server"
+      },
+      {
+        "title": "C# Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "C# Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "C# Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

@@ -1,0 +1,137 @@
+[
+  {
+    "title": "Kotlin Tutorial",
+    "items": [
+      {
+        "title": "Kotlin HOME",
+        "key": "index"
+      },
+      {
+        "title": "Kotlin Intro",
+        "key": "intro"
+      },
+      {
+        "title": "Kotlin Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "Kotlin Syntax",
+        "key": "syntax"
+      },
+      {
+        "title": "Kotlin Output",
+        "key": "output"
+      },
+      {
+        "title": "Kotlin Comments",
+        "key": "comments"
+      },
+      {
+        "title": "Kotlin Variables",
+        "key": "variables"
+      },
+      {
+        "title": "Kotlin Data Types",
+        "key": "data-types"
+      },
+      {
+        "title": "Kotlin Operators",
+        "key": "operators"
+      },
+      {
+        "title": "Kotlin Strings",
+        "key": "strings"
+      },
+      {
+        "title": "Kotlin Booleans",
+        "key": "booleans"
+      },
+      {
+        "title": "Kotlin If...Else",
+        "key": "if-else"
+      },
+      {
+        "title": "Kotlin When",
+        "key": "when"
+      },
+      {
+        "title": "Kotlin While Loop",
+        "key": "while-loop"
+      },
+      {
+        "title": "Kotlin Break/Continue",
+        "key": "break-continue"
+      },
+      {
+        "title": "Kotlin Arrays",
+        "key": "arrays"
+      },
+      {
+        "title": "Kotlin For Loop",
+        "key": "for-loop"
+      },
+      {
+        "title": "Kotlin Ranges",
+        "key": "ranges"
+      },
+      {
+        "title": "Kotlin Functions",
+        "key": "functions"
+      }
+    ]
+  },
+  {
+    "title": "Kotlin Classes",
+    "items": [
+      {
+        "title": "Kotlin OOP",
+        "key": "oop"
+      },
+      {
+        "title": "Kotlin Classes/Objects",
+        "key": "classes-objects"
+      },
+      {
+        "title": "Kotlin Constructors",
+        "key": "constructors"
+      },
+      {
+        "title": "Kotlin Class Functions",
+        "key": "class-functions"
+      },
+      {
+        "title": "Kotlin Inheritance",
+        "key": "inheritance"
+      }
+    ]
+  },
+  {
+    "title": "Kotlin Examples",
+    "items": [
+      {
+        "title": "Kotlin Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "Kotlin Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "Kotlin Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "Kotlin Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "Kotlin Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "Kotlin Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

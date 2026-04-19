@@ -1,0 +1,256 @@
+[
+  {
+    "title": "Bootstrap 5 Tutorial",
+    "items": [
+      {
+        "title": "BS5 HOME",
+        "key": "index"
+      },
+      {
+        "title": "BS5 Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "BS5 Containers",
+        "key": "containers"
+      },
+      {
+        "title": "BS5 Grid Basic",
+        "key": "grid-basic"
+      },
+      {
+        "title": "BS5 Typography",
+        "key": "typography"
+      },
+      {
+        "title": "BS5 Colors",
+        "key": "colors",
+        "children": [
+          {
+            "title": "Text colors",
+            "key": "text-colors"
+          },
+          {
+            "title": "Background colors",
+            "key": "background-colors"
+          }
+        ]
+      },
+      {
+        "title": "BS5 Tables",
+        "key": "tables"
+      },
+      {
+        "title": "BS5 Images",
+        "key": "images"
+      },
+      {
+        "title": "BS5 Jumbotron",
+        "key": "jumbotron"
+      },
+      {
+        "title": "BS5 Alerts",
+        "key": "alerts"
+      },
+      {
+        "title": "BS5 Buttons",
+        "key": "buttons"
+      },
+      {
+        "title": "BS5 Button Groups",
+        "key": "button-groups"
+      },
+      {
+        "title": "BS5 Badges",
+        "key": "badges"
+      },
+      {
+        "title": "BS5 Progress Bars",
+        "key": "progress-bars"
+      },
+      {
+        "title": "BS5 Spinners",
+        "key": "spinners"
+      },
+      {
+        "title": "BS5 Pagination",
+        "key": "pagination"
+      },
+      {
+        "title": "BS5 List Groups",
+        "key": "list-groups"
+      },
+      {
+        "title": "BS5 Cards",
+        "key": "cards"
+      },
+      {
+        "title": "BS5 Dropdowns",
+        "key": "dropdowns"
+      },
+      {
+        "title": "BS5 Collapse",
+        "key": "collapse"
+      },
+      {
+        "title": "BS5 Navs",
+        "key": "navs"
+      },
+      {
+        "title": "BS5 Navbar",
+        "key": "navbar"
+      },
+      {
+        "title": "BS5 Carousel",
+        "key": "carousel"
+      },
+      {
+        "title": "BS5 Modal",
+        "key": "modal"
+      },
+      {
+        "title": "BS5 Tooltip",
+        "key": "tooltip"
+      },
+      {
+        "title": "BS5 Popover",
+        "key": "popover"
+      },
+      {
+        "title": "BS5 Toast",
+        "key": "toast"
+      },
+      {
+        "title": "BS5 Scrollspy",
+        "key": "scrollspy"
+      },
+      {
+        "title": "BS5 Offcanvas",
+        "key": "offcanvas"
+      },
+      {
+        "title": "BS5 Utilities",
+        "key": "utilities"
+      },
+      {
+        "title": "BS5 Dark Mode",
+        "key": "dark-mode"
+      },
+      {
+        "title": "BS5 Flex",
+        "key": "flex"
+      }
+    ]
+  },
+  {
+    "title": "Bootstrap 5 Forms",
+    "items": [
+      {
+        "title": "BS5 Forms",
+        "key": "forms"
+      },
+      {
+        "title": "BS5 Select Menus",
+        "key": "select-menus"
+      },
+      {
+        "title": "BS5 Checks and Radios",
+        "key": "checks-and-radios"
+      },
+      {
+        "title": "BS5 Range",
+        "key": "range"
+      },
+      {
+        "title": "BS5 Input Groups",
+        "key": "input-groups"
+      },
+      {
+        "title": "BS5 Floating Labels",
+        "key": "floating-labels"
+      },
+      {
+        "title": "BS5 Form Validation",
+        "key": "form-validation"
+      }
+    ]
+  },
+  {
+    "title": "Bootstrap 5 Grid",
+    "items": [
+      {
+        "title": "BS5 Grid System",
+        "key": "grid-system"
+      },
+      {
+        "title": "BS5 Stacked/Horizontal",
+        "key": "stacked-horizontal"
+      },
+      {
+        "title": "BS5 Grid XSmall",
+        "key": "grid-xsmall"
+      },
+      {
+        "title": "BS5 Grid Small",
+        "key": "grid-small"
+      },
+      {
+        "title": "BS5 Grid Medium",
+        "key": "grid-medium"
+      },
+      {
+        "title": "BS5 Grid Large",
+        "key": "grid-large"
+      },
+      {
+        "title": "BS5 Grid XLarge",
+        "key": "grid-xlarge"
+      },
+      {
+        "title": "BS5 Grid XXL",
+        "key": "grid-xxl"
+      },
+      {
+        "title": "BS5 Grid Examples",
+        "key": "grid-examples"
+      }
+    ]
+  },
+  {
+    "title": "Bootstrap 5 Other",
+    "items": [
+      {
+        "title": "BS5 Basic Template",
+        "key": "basic-template"
+      },
+      {
+        "title": "BS5 Editor",
+        "key": "editor"
+      },
+      {
+        "title": "BS5 Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "BS5 Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "BS5 Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "BS5 Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "BS5 Interview Prep",
+        "key": "interview-prep"
+      },
+      {
+        "title": "BS5 Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

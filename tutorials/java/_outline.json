@@ -1,0 +1,2024 @@
+[
+  {
+    "title": "Java Tutorial",
+    "items": [
+      {
+        "title": "Java HOME",
+        "key": "index"
+      },
+      {
+        "title": "Java Intro",
+        "key": "intro"
+      },
+      {
+        "title": "Java Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "Java Syntax",
+        "key": "syntax",
+        "children": [
+          {
+            "title": "Syntax",
+            "key": "syntax-2"
+          },
+          {
+            "title": "Statements",
+            "key": "statements"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge"
+          }
+        ]
+      },
+      {
+        "title": "Java Output",
+        "key": "output",
+        "children": [
+          {
+            "title": "Print text",
+            "key": "print-text"
+          },
+          {
+            "title": "Print numbers",
+            "key": "print-numbers"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-2"
+          }
+        ]
+      },
+      {
+        "title": "Java Comments",
+        "key": "comments"
+      }
+    ]
+  },
+  {
+    "title": "Java Variables and Data",
+    "items": [
+      {
+        "title": "Java Variables",
+        "key": "variables",
+        "children": [
+          {
+            "title": "Variables",
+            "key": "variables-2"
+          },
+          {
+            "title": "Print Variables",
+            "key": "print-variables"
+          },
+          {
+            "title": "Multiple Variables",
+            "key": "multiple-variables"
+          },
+          {
+            "title": "Identifiers",
+            "key": "identifiers"
+          },
+          {
+            "title": "Constants (Final)",
+            "key": "constants-final"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-3"
+          }
+        ]
+      },
+      {
+        "title": "Java Data Types",
+        "key": "data-types",
+        "children": [
+          {
+            "title": "Data Types",
+            "key": "data-types-2"
+          },
+          {
+            "title": "Numbers",
+            "key": "numbers"
+          },
+          {
+            "title": "Booleans",
+            "key": "booleans"
+          },
+          {
+            "title": "Characters",
+            "key": "characters"
+          },
+          {
+            "title": "Real-Life Example",
+            "key": "real-life-example"
+          },
+          {
+            "title": "Non-primitive Types",
+            "key": "non-primitive-types"
+          },
+          {
+            "title": "The var Keyword",
+            "key": "the-var-keyword"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-4"
+          }
+        ]
+      },
+      {
+        "title": "Java Type Casting",
+        "key": "type-casting"
+      }
+    ]
+  },
+  {
+    "title": "Java Operators",
+    "items": [
+      {
+        "title": "Operators",
+        "key": "operators",
+        "children": [
+          {
+            "title": "Arithmetic",
+            "key": "arithmetic"
+          },
+          {
+            "title": "Assignment",
+            "key": "assignment"
+          },
+          {
+            "title": "Comparison",
+            "key": "comparison"
+          },
+          {
+            "title": "Logical",
+            "key": "logical"
+          },
+          {
+            "title": "Precedence",
+            "key": "precedence"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Java Strings and Math",
+    "items": [
+      {
+        "title": "Java Strings",
+        "key": "strings",
+        "children": [
+          {
+            "title": "Strings",
+            "key": "strings-2"
+          },
+          {
+            "title": "Concatenation",
+            "key": "concatenation"
+          },
+          {
+            "title": "Numbers and Strings",
+            "key": "numbers-and-strings"
+          },
+          {
+            "title": "Special Characters",
+            "key": "special-characters"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-6"
+          }
+        ]
+      },
+      {
+        "title": "Java Math",
+        "key": "math"
+      }
+    ]
+  },
+  {
+    "title": "Java Booleans and Conditions",
+    "items": [
+      {
+        "title": "Java Booleans",
+        "key": "booleans-2",
+        "children": [
+          {
+            "title": "Booleans",
+            "key": "booleans-3"
+          },
+          {
+            "title": "Real-Life Example",
+            "key": "real-life-example-2"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-7"
+          }
+        ]
+      },
+      {
+        "title": "Java If...Else",
+        "key": "if-else",
+        "children": [
+          {
+            "title": "if",
+            "key": "if"
+          },
+          {
+            "title": "else",
+            "key": "else"
+          },
+          {
+            "title": "else if",
+            "key": "else-if"
+          },
+          {
+            "title": "Short Hand If...Else",
+            "key": "short-hand-if-else"
+          },
+          {
+            "title": "Nested If",
+            "key": "nested-if"
+          },
+          {
+            "title": "Logical Operators",
+            "key": "logical-operators"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples-2"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-8"
+          }
+        ]
+      },
+      {
+        "title": "Java Switch",
+        "key": "switch",
+        "children": [
+          {
+            "title": "Switch",
+            "key": "switch-2"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-9"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Java Loops",
+    "items": [
+      {
+        "title": "Java While Loop",
+        "key": "while-loop",
+        "children": [
+          {
+            "title": "While Loop",
+            "key": "while-loop-2"
+          },
+          {
+            "title": "Do/While Loop",
+            "key": "do-while-loop"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples-3"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-10"
+          }
+        ]
+      },
+      {
+        "title": "Java For Loop",
+        "key": "for-loop",
+        "children": [
+          {
+            "title": "For Loop",
+            "key": "for-loop-2"
+          },
+          {
+            "title": "Nested Loops",
+            "key": "nested-loops"
+          },
+          {
+            "title": "For-Each Loop",
+            "key": "for-each-loop"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples-4"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-11"
+          }
+        ]
+      },
+      {
+        "title": "Java Break/Continue",
+        "key": "break-continue"
+      }
+    ]
+  },
+  {
+    "title": "Java Arrays",
+    "items": [
+      {
+        "title": "Arrays",
+        "key": "arrays",
+        "children": [
+          {
+            "title": "Loop Through an Array",
+            "key": "loop-through-an-array"
+          },
+          {
+            "title": "Real-Life Examples",
+            "key": "real-life-examples-5"
+          },
+          {
+            "title": "Multidimensional Arrays",
+            "key": "multidimensional-arrays"
+          },
+          {
+            "title": "Code Challenge",
+            "key": "code-challenge-12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Java Methods",
+    "items": [
+      {
+        "title": "Java Methods",
+        "key": "methods"
+      },
+      {
+        "title": "Java Method Challenge",
+        "key": "method-challenge"
+      },
+      {
+        "title": "Java Method Parameters",
+        "key": "method-parameters",
+        "children": [
+          {
+            "title": "Parameters",
+            "key": "parameters"
+          },
+          {
+            "title": "Return values",
+            "key": "return-values"
+          },
+          {
+            "title": "Code challenge",
+            "key": "code-challenge-13"
+          }
+        ]
+      },
+      {
+        "title": "Java Method Overloading",
+        "key": "method-overloading"
+      },
+      {
+        "title": "Java Scope",
+        "key": "scope"
+      },
+      {
+        "title": "Java Recursion",
+        "key": "recursion"
+      }
+    ]
+  },
+  {
+    "title": "Java Classes and OOP",
+    "items": [
+      {
+        "title": "Java Classes",
+        "key": "classes"
+      },
+      {
+        "title": "Java OOP",
+        "key": "oop"
+      },
+      {
+        "title": "Java Classes/Objects",
+        "key": "classes-objects"
+      },
+      {
+        "title": "Java Class Attributes",
+        "key": "class-attributes"
+      },
+      {
+        "title": "Java Class Methods",
+        "key": "class-methods"
+      },
+      {
+        "title": "Java Class Challenge",
+        "key": "class-challenge"
+      },
+      {
+        "title": "Java Constructors",
+        "key": "constructors"
+      },
+      {
+        "title": "Java this Keyword",
+        "key": "this-keyword"
+      },
+      {
+        "title": "Java Modifiers",
+        "key": "modifiers",
+        "children": [
+          {
+            "title": "Access Modifiers",
+            "key": "access-modifiers"
+          },
+          {
+            "title": "Non-Access Modifiers",
+            "key": "non-access-modifiers"
+          }
+        ]
+      },
+      {
+        "title": "Java Encapsulation",
+        "key": "encapsulation"
+      },
+      {
+        "title": "Java Packages / API",
+        "key": "packages-api"
+      },
+      {
+        "title": "Java Inheritance",
+        "key": "inheritance"
+      },
+      {
+        "title": "Java Polymorphism",
+        "key": "polymorphism"
+      },
+      {
+        "title": "Java super Keyword",
+        "key": "super-keyword"
+      },
+      {
+        "title": "Java Inner Classes",
+        "key": "inner-classes"
+      },
+      {
+        "title": "Java Abstraction",
+        "key": "abstraction"
+      },
+      {
+        "title": "Java Interface",
+        "key": "interface"
+      },
+      {
+        "title": "Java Anonymous",
+        "key": "anonymous"
+      },
+      {
+        "title": "Java Enum",
+        "key": "enum",
+        "children": [
+          {
+            "title": "Enum",
+            "key": "enum-2"
+          },
+          {
+            "title": "Enum constructor",
+            "key": "enum-constructor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Java Utilities",
+    "items": [
+      {
+        "title": "Java User Input",
+        "key": "user-input"
+      },
+      {
+        "title": "Java Date",
+        "key": "date"
+      }
+    ]
+  },
+  {
+    "title": "Java Errors and Debugging",
+    "items": [
+      {
+        "title": "Java Errors",
+        "key": "errors"
+      },
+      {
+        "title": "Java Errors",
+        "key": "errors-2"
+      },
+      {
+        "title": "Java Debugging",
+        "key": "debugging"
+      },
+      {
+        "title": "Java Exceptions",
+        "key": "exceptions"
+      },
+      {
+        "title": "Java Multiple Exceptions",
+        "key": "multiple-exceptions"
+      },
+      {
+        "title": "Java try-with-resources",
+        "key": "try-with-resources"
+      }
+    ]
+  },
+  {
+    "title": "Java File Handling",
+    "items": [
+      {
+        "title": "Java Files",
+        "key": "files"
+      },
+      {
+        "title": "Java Create Files",
+        "key": "create-files"
+      },
+      {
+        "title": "Java Write Files",
+        "key": "write-files"
+      },
+      {
+        "title": "Java Read Files",
+        "key": "read-files"
+      },
+      {
+        "title": "Java Delete Files",
+        "key": "delete-files"
+      }
+    ]
+  },
+  {
+    "title": "Java I/O Streams",
+    "items": [
+      {
+        "title": "Java I/O Streams",
+        "key": "i-o-streams"
+      },
+      {
+        "title": "Java FileInputStream",
+        "key": "fileinputstream"
+      },
+      {
+        "title": "Java FileOutputStream",
+        "key": "fileoutputstream"
+      },
+      {
+        "title": "Java BufferedReader",
+        "key": "bufferedreader"
+      },
+      {
+        "title": "Java BufferedWriter",
+        "key": "bufferedwriter"
+      }
+    ]
+  },
+  {
+    "title": "Java Data Structures",
+    "items": [
+      {
+        "title": "Java Data Structures",
+        "key": "data-structures"
+      },
+      {
+        "title": "Java Collections",
+        "key": "collections"
+      },
+      {
+        "title": "Java List",
+        "key": "list"
+      },
+      {
+        "title": "Java ArrayList",
+        "key": "arraylist"
+      },
+      {
+        "title": "Java LinkedList",
+        "key": "linkedlist"
+      },
+      {
+        "title": "Java List Sorting",
+        "key": "list-sorting"
+      },
+      {
+        "title": "Java Set",
+        "key": "set"
+      },
+      {
+        "title": "Java HashSet",
+        "key": "hashset"
+      },
+      {
+        "title": "Java TreeSet",
+        "key": "treeset"
+      },
+      {
+        "title": "Java LinkedHashSet",
+        "key": "linkedhashset"
+      },
+      {
+        "title": "Java Map",
+        "key": "map"
+      },
+      {
+        "title": "Java HashMap",
+        "key": "hashmap"
+      },
+      {
+        "title": "Java TreeMap",
+        "key": "treemap"
+      },
+      {
+        "title": "Java LinkedHashMap",
+        "key": "linkedhashmap"
+      },
+      {
+        "title": "Java Iterator",
+        "key": "iterator"
+      },
+      {
+        "title": "Java Algorithms",
+        "key": "algorithms"
+      }
+    ]
+  },
+  {
+    "title": "Java Advanced",
+    "items": [
+      {
+        "title": "Java Wrapper Classes",
+        "key": "wrapper-classes"
+      },
+      {
+        "title": "Java Generics",
+        "key": "generics"
+      },
+      {
+        "title": "Java Annotations",
+        "key": "annotations"
+      },
+      {
+        "title": "Java RegEx",
+        "key": "regex"
+      },
+      {
+        "title": "Java Threads",
+        "key": "threads"
+      },
+      {
+        "title": "Java Lambda",
+        "key": "lambda"
+      },
+      {
+        "title": "Java Advanced Sorting",
+        "key": "advanced-sorting"
+      }
+    ]
+  },
+  {
+    "title": "Java Projects",
+    "items": [
+      {
+        "title": "Java Projects",
+        "key": "projects"
+      }
+    ]
+  },
+  {
+    "title": "Java How To",
+    "items": [
+      {
+        "title": "Java How To's",
+        "key": "how-tos",
+        "children": [
+          {
+            "title": "How Tos",
+            "key": "how-tos-2"
+          },
+          {
+            "title": "Add Two Numbers",
+            "key": "add-two-numbers"
+          },
+          {
+            "title": "Swap Two Variables",
+            "key": "swap-two-variables"
+          },
+          {
+            "title": "Even or Odd Number",
+            "key": "even-or-odd-number"
+          },
+          {
+            "title": "Reverse a Number",
+            "key": "reverse-a-number"
+          },
+          {
+            "title": "Positive or Negative",
+            "key": "positive-or-negative"
+          },
+          {
+            "title": "Square Root",
+            "key": "square-root"
+          },
+          {
+            "title": "Area of Rectangle",
+            "key": "area-of-rectangle"
+          },
+          {
+            "title": "Celsius to Fahrenheit",
+            "key": "celsius-to-fahrenheit"
+          },
+          {
+            "title": "Sum of Digits",
+            "key": "sum-of-digits"
+          },
+          {
+            "title": "Check Armstrong Num",
+            "key": "check-armstrong-num"
+          },
+          {
+            "title": "Random Number",
+            "key": "random-number"
+          },
+          {
+            "title": "Count Words",
+            "key": "count-words"
+          },
+          {
+            "title": "Count Vowels in a String",
+            "key": "count-vowels-in-a-string"
+          },
+          {
+            "title": "Remove Vowels",
+            "key": "remove-vowels"
+          },
+          {
+            "title": "Count Digits in a String",
+            "key": "count-digits-in-a-string"
+          },
+          {
+            "title": "Reverse a String",
+            "key": "reverse-a-string"
+          },
+          {
+            "title": "Palindrome Check",
+            "key": "palindrome-check"
+          },
+          {
+            "title": "Check Anagram",
+            "key": "check-anagram"
+          },
+          {
+            "title": "Convert String to Array",
+            "key": "convert-string-to-array"
+          },
+          {
+            "title": "Remove Whitespace",
+            "key": "remove-whitespace"
+          },
+          {
+            "title": "Count Character Frequency",
+            "key": "count-character-frequency"
+          },
+          {
+            "title": "Sum of Array Elements",
+            "key": "sum-of-array-elements"
+          },
+          {
+            "title": "Find Array Average",
+            "key": "find-array-average"
+          },
+          {
+            "title": "Sort an Array",
+            "key": "sort-an-array"
+          },
+          {
+            "title": "Find Smallest Element",
+            "key": "find-smallest-element"
+          },
+          {
+            "title": "Find Largest Element",
+            "key": "find-largest-element"
+          },
+          {
+            "title": "Second Largest Array",
+            "key": "second-largest-array"
+          },
+          {
+            "title": "Min and Max Array",
+            "key": "min-and-max-array"
+          },
+          {
+            "title": "Merge Two Arrays",
+            "key": "merge-two-arrays"
+          },
+          {
+            "title": "Remove Duplicates",
+            "key": "remove-duplicates"
+          },
+          {
+            "title": "Find Duplicates",
+            "key": "find-duplicates"
+          },
+          {
+            "title": "Shuffle an Array",
+            "key": "shuffle-an-array"
+          },
+          {
+            "title": "Factorial of a Number",
+            "key": "factorial-of-a-number"
+          },
+          {
+            "title": "Fibonacci Sequence",
+            "key": "fibonacci-sequence"
+          },
+          {
+            "title": "Find GCD",
+            "key": "find-gcd"
+          },
+          {
+            "title": "Check Prime Number",
+            "key": "check-prime-number"
+          },
+          {
+            "title": "ArrayList Loop",
+            "key": "arraylist-loop"
+          },
+          {
+            "title": "HashMap Loop",
+            "key": "hashmap-loop"
+          },
+          {
+            "title": "Loop Through an Enum",
+            "key": "loop-through-an-enum"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Java Reference",
+    "items": [
+      {
+        "title": "Java Keywords",
+        "key": "keywords",
+        "children": [
+          {
+            "title": "assert",
+            "key": "assert"
+          },
+          {
+            "title": "abstract",
+            "key": "abstract"
+          },
+          {
+            "title": "boolean",
+            "key": "boolean"
+          },
+          {
+            "title": "break",
+            "key": "break"
+          },
+          {
+            "title": "byte",
+            "key": "byte"
+          },
+          {
+            "title": "case",
+            "key": "case"
+          },
+          {
+            "title": "catch",
+            "key": "catch"
+          },
+          {
+            "title": "char",
+            "key": "char"
+          },
+          {
+            "title": "class",
+            "key": "class"
+          },
+          {
+            "title": "continue",
+            "key": "continue"
+          },
+          {
+            "title": "default",
+            "key": "default"
+          },
+          {
+            "title": "do",
+            "key": "do"
+          },
+          {
+            "title": "double",
+            "key": "double"
+          },
+          {
+            "title": "else",
+            "key": "else-2"
+          },
+          {
+            "title": "enum",
+            "key": "enum-3"
+          },
+          {
+            "title": "exports",
+            "key": "exports"
+          },
+          {
+            "title": "extends",
+            "key": "extends"
+          },
+          {
+            "title": "final",
+            "key": "final"
+          },
+          {
+            "title": "finally",
+            "key": "finally"
+          },
+          {
+            "title": "float",
+            "key": "float"
+          },
+          {
+            "title": "for",
+            "key": "for"
+          },
+          {
+            "title": "if",
+            "key": "if-2"
+          },
+          {
+            "title": "implements",
+            "key": "implements"
+          },
+          {
+            "title": "import",
+            "key": "import"
+          },
+          {
+            "title": "instanceof",
+            "key": "instanceof"
+          },
+          {
+            "title": "int",
+            "key": "int"
+          },
+          {
+            "title": "interface",
+            "key": "interface-2"
+          },
+          {
+            "title": "long",
+            "key": "long"
+          },
+          {
+            "title": "module",
+            "key": "module"
+          },
+          {
+            "title": "native",
+            "key": "native"
+          },
+          {
+            "title": "new",
+            "key": "new"
+          },
+          {
+            "title": "package",
+            "key": "package"
+          },
+          {
+            "title": "private",
+            "key": "private"
+          },
+          {
+            "title": "protected",
+            "key": "protected"
+          },
+          {
+            "title": "public",
+            "key": "public"
+          },
+          {
+            "title": "return",
+            "key": "return"
+          },
+          {
+            "title": "requires",
+            "key": "requires"
+          },
+          {
+            "title": "short",
+            "key": "short"
+          },
+          {
+            "title": "static",
+            "key": "static"
+          },
+          {
+            "title": "super",
+            "key": "super"
+          },
+          {
+            "title": "switch",
+            "key": "switch-3"
+          },
+          {
+            "title": "synchronized",
+            "key": "synchronized"
+          },
+          {
+            "title": "this",
+            "key": "this"
+          },
+          {
+            "title": "throw",
+            "key": "throw"
+          },
+          {
+            "title": "throws",
+            "key": "throws"
+          },
+          {
+            "title": "transient",
+            "key": "transient"
+          },
+          {
+            "title": "try",
+            "key": "try"
+          },
+          {
+            "title": "var",
+            "key": "var"
+          },
+          {
+            "title": "void",
+            "key": "void"
+          },
+          {
+            "title": "volatile",
+            "key": "volatile"
+          },
+          {
+            "title": "while",
+            "key": "while"
+          }
+        ]
+      },
+      {
+        "title": "Java String Methods",
+        "key": "string-methods",
+        "children": [
+          {
+            "title": "charAt()",
+            "key": "charat"
+          },
+          {
+            "title": "codePointAt()",
+            "key": "codepointat"
+          },
+          {
+            "title": "codePointBefore()",
+            "key": "codepointbefore"
+          },
+          {
+            "title": "codePointCount()",
+            "key": "codepointcount"
+          },
+          {
+            "title": "compareTo()",
+            "key": "compareto"
+          },
+          {
+            "title": "compareToIgnoreCase()",
+            "key": "comparetoignorecase"
+          },
+          {
+            "title": "concat()",
+            "key": "concat"
+          },
+          {
+            "title": "contains()",
+            "key": "contains"
+          },
+          {
+            "title": "contentEquals()",
+            "key": "contentequals"
+          },
+          {
+            "title": "copyValueOf()",
+            "key": "copyvalueof"
+          },
+          {
+            "title": "endsWith()",
+            "key": "endswith"
+          },
+          {
+            "title": "equals()",
+            "key": "equals"
+          },
+          {
+            "title": "equalsIgnoreCase()",
+            "key": "equalsignorecase"
+          },
+          {
+            "title": "format()",
+            "key": "format"
+          },
+          {
+            "title": "getBytes()",
+            "key": "getbytes"
+          },
+          {
+            "title": "getChars()",
+            "key": "getchars"
+          },
+          {
+            "title": "hashCode()",
+            "key": "hashcode"
+          },
+          {
+            "title": "indexOf()",
+            "key": "indexof"
+          },
+          {
+            "title": "isEmpty()",
+            "key": "isempty"
+          },
+          {
+            "title": "join()",
+            "key": "join"
+          },
+          {
+            "title": "lastIndexOf()",
+            "key": "lastindexof"
+          },
+          {
+            "title": "length()",
+            "key": "length"
+          },
+          {
+            "title": "matches()",
+            "key": "matches"
+          },
+          {
+            "title": "offsetByCodePoints()",
+            "key": "offsetbycodepoints"
+          },
+          {
+            "title": "regionMatches()",
+            "key": "regionmatches"
+          },
+          {
+            "title": "replace()",
+            "key": "replace"
+          },
+          {
+            "title": "replaceAll()",
+            "key": "replaceall"
+          },
+          {
+            "title": "replaceFirst()",
+            "key": "replacefirst"
+          },
+          {
+            "title": "split()",
+            "key": "split"
+          },
+          {
+            "title": "startsWith()",
+            "key": "startswith"
+          },
+          {
+            "title": "subSequence()",
+            "key": "subsequence"
+          },
+          {
+            "title": "substring()",
+            "key": "substring"
+          },
+          {
+            "title": "toCharArray()",
+            "key": "tochararray"
+          },
+          {
+            "title": "toLowerCase()",
+            "key": "tolowercase"
+          },
+          {
+            "title": "toString()",
+            "key": "tostring"
+          },
+          {
+            "title": "toUpperCase()",
+            "key": "touppercase"
+          },
+          {
+            "title": "trim()",
+            "key": "trim"
+          },
+          {
+            "title": "valueOf()",
+            "key": "valueof"
+          }
+        ]
+      },
+      {
+        "title": "Java Math Methods",
+        "key": "math-methods",
+        "children": [
+          {
+            "title": "abs()",
+            "key": "abs"
+          },
+          {
+            "title": "acos()",
+            "key": "acos"
+          },
+          {
+            "title": "addExact()",
+            "key": "addexact"
+          },
+          {
+            "title": "asin()",
+            "key": "asin"
+          },
+          {
+            "title": "atan()",
+            "key": "atan"
+          },
+          {
+            "title": "atan2()",
+            "key": "atan2"
+          },
+          {
+            "title": "cbrt()",
+            "key": "cbrt"
+          },
+          {
+            "title": "ceil()",
+            "key": "ceil"
+          },
+          {
+            "title": "copySign()",
+            "key": "copysign"
+          },
+          {
+            "title": "cos()",
+            "key": "cos"
+          },
+          {
+            "title": "cosh()",
+            "key": "cosh"
+          },
+          {
+            "title": "decrementExact()",
+            "key": "decrementexact"
+          },
+          {
+            "title": "exp()",
+            "key": "exp"
+          },
+          {
+            "title": "expm1()",
+            "key": "expm1"
+          },
+          {
+            "title": "floor()",
+            "key": "floor"
+          },
+          {
+            "title": "floorDiv()",
+            "key": "floordiv"
+          },
+          {
+            "title": "floorMod()",
+            "key": "floormod"
+          },
+          {
+            "title": "getExponent()",
+            "key": "getexponent"
+          },
+          {
+            "title": "hypot()",
+            "key": "hypot"
+          },
+          {
+            "title": "IEEEremainder()",
+            "key": "ieeeremainder"
+          },
+          {
+            "title": "incrementExact()",
+            "key": "incrementexact"
+          },
+          {
+            "title": "log()",
+            "key": "log"
+          },
+          {
+            "title": "log10()",
+            "key": "log10"
+          },
+          {
+            "title": "log1p()",
+            "key": "log1p"
+          },
+          {
+            "title": "max()",
+            "key": "max"
+          },
+          {
+            "title": "min()",
+            "key": "min"
+          },
+          {
+            "title": "multiplyExact()",
+            "key": "multiplyexact"
+          },
+          {
+            "title": "negateExact()",
+            "key": "negateexact"
+          },
+          {
+            "title": "nextAfter()",
+            "key": "nextafter"
+          },
+          {
+            "title": "nextDown()",
+            "key": "nextdown"
+          },
+          {
+            "title": "nextUp()",
+            "key": "nextup"
+          },
+          {
+            "title": "pow()",
+            "key": "pow"
+          },
+          {
+            "title": "random()",
+            "key": "random"
+          },
+          {
+            "title": "rint()",
+            "key": "rint"
+          },
+          {
+            "title": "round()",
+            "key": "round"
+          },
+          {
+            "title": "scalb()",
+            "key": "scalb"
+          },
+          {
+            "title": "signum()",
+            "key": "signum"
+          },
+          {
+            "title": "sin()",
+            "key": "sin"
+          },
+          {
+            "title": "sinh()",
+            "key": "sinh"
+          },
+          {
+            "title": "sqrt()",
+            "key": "sqrt"
+          },
+          {
+            "title": "subtractExact()",
+            "key": "subtractexact"
+          },
+          {
+            "title": "tan()",
+            "key": "tan"
+          },
+          {
+            "title": "tanh()",
+            "key": "tanh"
+          },
+          {
+            "title": "toDegrees()",
+            "key": "todegrees"
+          },
+          {
+            "title": "toIntExact()",
+            "key": "tointexact"
+          },
+          {
+            "title": "toRadians()",
+            "key": "toradians"
+          },
+          {
+            "title": "ulp()",
+            "key": "ulp"
+          }
+        ]
+      },
+      {
+        "title": "Java Output Methods",
+        "key": "output-methods",
+        "children": [
+          {
+            "title": "Print()",
+            "key": "print"
+          },
+          {
+            "title": "Printf()",
+            "key": "printf"
+          },
+          {
+            "title": "Println()",
+            "key": "println"
+          }
+        ]
+      },
+      {
+        "title": "Java Arrays Methods",
+        "key": "arrays-methods",
+        "children": [
+          {
+            "title": "Compare()",
+            "key": "compare"
+          },
+          {
+            "title": "Equals()",
+            "key": "equals-2"
+          },
+          {
+            "title": "Sort()",
+            "key": "sort"
+          },
+          {
+            "title": "Fill()",
+            "key": "fill"
+          },
+          {
+            "title": "length",
+            "key": "length-2"
+          }
+        ]
+      },
+      {
+        "title": "Java ArrayList Methods",
+        "key": "arraylist-methods",
+        "children": [
+          {
+            "title": "add()",
+            "key": "add"
+          },
+          {
+            "title": "addAll()",
+            "key": "addall"
+          },
+          {
+            "title": "clear()",
+            "key": "clear"
+          },
+          {
+            "title": "clone()",
+            "key": "clone"
+          },
+          {
+            "title": "contains()",
+            "key": "contains-2"
+          },
+          {
+            "title": "ensureCapacity()",
+            "key": "ensurecapacity"
+          },
+          {
+            "title": "forEach()",
+            "key": "foreach"
+          },
+          {
+            "title": "get()",
+            "key": "get"
+          },
+          {
+            "title": "indexOf()",
+            "key": "indexof-2"
+          },
+          {
+            "title": "isEmpty()",
+            "key": "isempty-2"
+          },
+          {
+            "title": "iterator()",
+            "key": "iterator-2"
+          },
+          {
+            "title": "lastIndexOf()",
+            "key": "lastindexof-2"
+          },
+          {
+            "title": "listIterator()",
+            "key": "listiterator"
+          },
+          {
+            "title": "remove()",
+            "key": "remove"
+          },
+          {
+            "title": "removeAll()",
+            "key": "removeall"
+          },
+          {
+            "title": "removeIf()",
+            "key": "removeif"
+          },
+          {
+            "title": "replaceAll()",
+            "key": "replaceall-2"
+          },
+          {
+            "title": "retainAll()",
+            "key": "retainall"
+          },
+          {
+            "title": "set()",
+            "key": "set-2"
+          },
+          {
+            "title": "size()",
+            "key": "size"
+          },
+          {
+            "title": "sort()",
+            "key": "sort-2"
+          },
+          {
+            "title": "spliterator()",
+            "key": "spliterator"
+          },
+          {
+            "title": "subList()",
+            "key": "sublist"
+          },
+          {
+            "title": "toArray()",
+            "key": "toarray"
+          },
+          {
+            "title": "trimToSize()",
+            "key": "trimtosize"
+          }
+        ]
+      },
+      {
+        "title": "Java LinkedList Methods",
+        "key": "linkedlist-methods",
+        "children": [
+          {
+            "title": "add()",
+            "key": "add-2"
+          },
+          {
+            "title": "addAll()",
+            "key": "addall-2"
+          },
+          {
+            "title": "clear()",
+            "key": "clear-2"
+          },
+          {
+            "title": "clone()",
+            "key": "clone-2"
+          },
+          {
+            "title": "contains()",
+            "key": "contains-3"
+          },
+          {
+            "title": "forEach()",
+            "key": "foreach-2"
+          },
+          {
+            "title": "get()",
+            "key": "get-2"
+          },
+          {
+            "title": "getFirst()",
+            "key": "getfirst"
+          },
+          {
+            "title": "getLast()",
+            "key": "getlast"
+          },
+          {
+            "title": "indexOf()",
+            "key": "indexof-3"
+          },
+          {
+            "title": "isEmpty()",
+            "key": "isempty-3"
+          },
+          {
+            "title": "iterator()",
+            "key": "iterator-3"
+          },
+          {
+            "title": "lastIndexOf()",
+            "key": "lastindexof-3"
+          },
+          {
+            "title": "listIterator()",
+            "key": "listiterator-2"
+          },
+          {
+            "title": "remove()",
+            "key": "remove-2"
+          },
+          {
+            "title": "removeAll()",
+            "key": "removeall-2"
+          },
+          {
+            "title": "removeFirst()",
+            "key": "removefirst"
+          },
+          {
+            "title": "removeIf()",
+            "key": "removeif-2"
+          },
+          {
+            "title": "removeLast()",
+            "key": "removelast"
+          },
+          {
+            "title": "replaceAll()",
+            "key": "replaceall-3"
+          },
+          {
+            "title": "retainAll()",
+            "key": "retainall-2"
+          },
+          {
+            "title": "set()",
+            "key": "set-3"
+          },
+          {
+            "title": "size()",
+            "key": "size-2"
+          },
+          {
+            "title": "sort()",
+            "key": "sort-3"
+          },
+          {
+            "title": "spliterator()",
+            "key": "spliterator-2"
+          },
+          {
+            "title": "sublist()",
+            "key": "sublist-2"
+          },
+          {
+            "title": "toArray()",
+            "key": "toarray-2"
+          }
+        ]
+      },
+      {
+        "title": "Java HashMap Methods",
+        "key": "hashmap-methods",
+        "children": [
+          {
+            "title": "clear()",
+            "key": "clear-3"
+          },
+          {
+            "title": "clone()",
+            "key": "clone-3"
+          },
+          {
+            "title": "compute()",
+            "key": "compute"
+          },
+          {
+            "title": "computeIfAbsent()",
+            "key": "computeifabsent"
+          },
+          {
+            "title": "computeIfPresent()",
+            "key": "computeifpresent"
+          },
+          {
+            "title": "containsKey()",
+            "key": "containskey"
+          },
+          {
+            "title": "containsValue()",
+            "key": "containsvalue"
+          },
+          {
+            "title": "entrySet()",
+            "key": "entryset"
+          },
+          {
+            "title": "forEach()",
+            "key": "foreach-3"
+          },
+          {
+            "title": "get()",
+            "key": "get-3"
+          },
+          {
+            "title": "getOrDefault()",
+            "key": "getordefault"
+          },
+          {
+            "title": "isEmpty()",
+            "key": "isempty-4"
+          },
+          {
+            "title": "keySet()",
+            "key": "keyset"
+          },
+          {
+            "title": "merge()",
+            "key": "merge"
+          },
+          {
+            "title": "put()",
+            "key": "put"
+          },
+          {
+            "title": "putAll()",
+            "key": "putall"
+          },
+          {
+            "title": "putIfAbsent()",
+            "key": "putifabsent"
+          },
+          {
+            "title": "remove()",
+            "key": "remove-3"
+          },
+          {
+            "title": "replace()",
+            "key": "replace-2"
+          },
+          {
+            "title": "replaceAll()",
+            "key": "replaceall-4"
+          },
+          {
+            "title": "size()",
+            "key": "size-3"
+          },
+          {
+            "title": "values()",
+            "key": "values"
+          }
+        ]
+      },
+      {
+        "title": "Java Scanner Methods",
+        "key": "scanner-methods",
+        "children": [
+          {
+            "title": "close()",
+            "key": "close"
+          },
+          {
+            "title": "delimiter()",
+            "key": "delimiter"
+          },
+          {
+            "title": "findInLine()",
+            "key": "findinline"
+          },
+          {
+            "title": "findWithinHorizon()",
+            "key": "findwithinhorizon"
+          },
+          {
+            "title": "hasNext()",
+            "key": "hasnext"
+          },
+          {
+            "title": "hasNextBoolean()",
+            "key": "hasnextboolean"
+          },
+          {
+            "title": "hasNextByte()",
+            "key": "hasnextbyte"
+          },
+          {
+            "title": "hasNextDouble()",
+            "key": "hasnextdouble"
+          },
+          {
+            "title": "hasNextFloat()",
+            "key": "hasnextfloat"
+          },
+          {
+            "title": "hasNextInt()",
+            "key": "hasnextint"
+          },
+          {
+            "title": "hasNextLine()",
+            "key": "hasnextline"
+          },
+          {
+            "title": "hasNextLong()",
+            "key": "hasnextlong"
+          },
+          {
+            "title": "hasNextShort()",
+            "key": "hasnextshort"
+          },
+          {
+            "title": "locale()",
+            "key": "locale"
+          },
+          {
+            "title": "next()",
+            "key": "next"
+          },
+          {
+            "title": "nextBoolean()",
+            "key": "nextboolean"
+          },
+          {
+            "title": "nextByte()",
+            "key": "nextbyte"
+          },
+          {
+            "title": "nextDouble()",
+            "key": "nextdouble"
+          },
+          {
+            "title": "nextFloat()",
+            "key": "nextfloat"
+          },
+          {
+            "title": "nextInt()",
+            "key": "nextint"
+          },
+          {
+            "title": "nextLine()",
+            "key": "nextline"
+          },
+          {
+            "title": "nextLong()",
+            "key": "nextlong"
+          },
+          {
+            "title": "nextShort()",
+            "key": "nextshort"
+          },
+          {
+            "title": "radix()",
+            "key": "radix"
+          },
+          {
+            "title": "reset()",
+            "key": "reset"
+          },
+          {
+            "title": "useDelimeter()",
+            "key": "usedelimeter"
+          },
+          {
+            "title": "useLocale()",
+            "key": "uselocale"
+          },
+          {
+            "title": "useRadix()",
+            "key": "useradix"
+          }
+        ]
+      },
+      {
+        "title": "Java File Methods",
+        "key": "file-methods"
+      },
+      {
+        "title": "Java FileInputStream",
+        "key": "fileinputstream-2"
+      },
+      {
+        "title": "Java FileOutputStream",
+        "key": "fileoutputstream-2"
+      },
+      {
+        "title": "Java BufferedReader",
+        "key": "bufferedreader-2"
+      },
+      {
+        "title": "Java BufferedWriter",
+        "key": "bufferedwriter-2"
+      },
+      {
+        "title": "Java Iterator Methods",
+        "key": "iterator-methods"
+      },
+      {
+        "title": "Java Collections Methods",
+        "key": "collections-methods"
+      },
+      {
+        "title": "Java System Methods",
+        "key": "system-methods"
+      },
+      {
+        "title": "Java Errors & Exceptions",
+        "key": "errors-and-exceptions"
+      }
+    ]
+  },
+  {
+    "title": "Java Examples and Practice",
+    "items": [
+      {
+        "title": "Java Examples",
+        "key": "examples"
+      },
+      {
+        "title": "Java Examples",
+        "key": "examples-2"
+      },
+      {
+        "title": "Java Videos",
+        "key": "videos"
+      },
+      {
+        "title": "Java Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "Java Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "Java Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "Java Code Challenges",
+        "key": "code-challenges"
+      }
+    ]
+  },
+  {
+    "title": "Java Learning Resources",
+    "items": [
+      {
+        "title": "Java Server",
+        "key": "server"
+      },
+      {
+        "title": "Java Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "Java Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "Java Interview Q&A",
+        "key": "interview-q-and-a"
+      },
+      {
+        "title": "Java Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

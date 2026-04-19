@@ -1,0 +1,277 @@
+[
+  {
+    "title": "R Tutorial",
+    "items": [
+      {
+        "title": "R HOME",
+        "key": "index"
+      },
+      {
+        "title": "R Intro",
+        "key": "intro"
+      },
+      {
+        "title": "R Get Started",
+        "key": "get-started"
+      },
+      {
+        "title": "R Syntax",
+        "key": "syntax",
+        "children": [
+          {
+            "title": "Syntax",
+            "key": "syntax-2"
+          },
+          {
+            "title": "print",
+            "key": "print"
+          }
+        ]
+      },
+      {
+        "title": "R Comments",
+        "key": "comments"
+      },
+      {
+        "title": "R Variables",
+        "key": "variables",
+        "children": [
+          {
+            "title": "Variables",
+            "key": "variables-2"
+          },
+          {
+            "title": "Concatenate Elements",
+            "key": "concatenate-elements"
+          },
+          {
+            "title": "Multiple Variables",
+            "key": "multiple-variables"
+          },
+          {
+            "title": "Variable Names",
+            "key": "variable-names"
+          }
+        ]
+      },
+      {
+        "title": "R Data Types",
+        "key": "data-types"
+      },
+      {
+        "title": "R Numbers",
+        "key": "numbers"
+      },
+      {
+        "title": "R Math",
+        "key": "math"
+      },
+      {
+        "title": "R Strings",
+        "key": "strings",
+        "children": [
+          {
+            "title": "Strings",
+            "key": "strings-2"
+          },
+          {
+            "title": "Escape characters",
+            "key": "escape-characters"
+          }
+        ]
+      },
+      {
+        "title": "R Booleans",
+        "key": "booleans"
+      },
+      {
+        "title": "R Operators",
+        "key": "operators"
+      },
+      {
+        "title": "R If...Else",
+        "key": "if-else",
+        "children": [
+          {
+            "title": "If...Else",
+            "key": "if-else-2"
+          },
+          {
+            "title": "Nested if",
+            "key": "nested-if"
+          },
+          {
+            "title": "And or",
+            "key": "and-or"
+          }
+        ]
+      },
+      {
+        "title": "R While Loop",
+        "key": "while-loop"
+      },
+      {
+        "title": "R For Loop",
+        "key": "for-loop",
+        "children": [
+          {
+            "title": "For loop",
+            "key": "for-loop-2"
+          },
+          {
+            "title": "Nested loop",
+            "key": "nested-loop"
+          }
+        ]
+      },
+      {
+        "title": "R Functions",
+        "key": "functions",
+        "children": [
+          {
+            "title": "Functions",
+            "key": "functions-2"
+          },
+          {
+            "title": "Nested Functions",
+            "key": "nested-functions"
+          },
+          {
+            "title": "Recursion",
+            "key": "recursion"
+          },
+          {
+            "title": "Global Variables",
+            "key": "global-variables"
+          }
+        ]
+      },
+      {
+        "title": "R Data Structures",
+        "key": "data-structures"
+      },
+      {
+        "title": "R Data Structures",
+        "key": "data-structures-2"
+      },
+      {
+        "title": "R Vectors",
+        "key": "vectors"
+      },
+      {
+        "title": "R Lists",
+        "key": "lists"
+      },
+      {
+        "title": "R Matrices",
+        "key": "matrices"
+      },
+      {
+        "title": "R Arrays",
+        "key": "arrays"
+      },
+      {
+        "title": "R Data Frames",
+        "key": "data-frames"
+      },
+      {
+        "title": "R Factors",
+        "key": "factors"
+      },
+      {
+        "title": "R Graphics",
+        "key": "graphics"
+      },
+      {
+        "title": "R Plot",
+        "key": "plot"
+      },
+      {
+        "title": "R Line",
+        "key": "line"
+      },
+      {
+        "title": "R Scatterplot",
+        "key": "scatterplot"
+      },
+      {
+        "title": "R Pie Charts",
+        "key": "pie-charts"
+      },
+      {
+        "title": "R Bars",
+        "key": "bars"
+      },
+      {
+        "title": "R Statistics",
+        "key": "statistics"
+      },
+      {
+        "title": "R Statistics Intro",
+        "key": "statistics-intro"
+      },
+      {
+        "title": "R Data Set",
+        "key": "data-set"
+      },
+      {
+        "title": "R Max and Min",
+        "key": "max-and-min"
+      },
+      {
+        "title": "R Mean Median Mode",
+        "key": "mean-median-mode",
+        "children": [
+          {
+            "title": "R Mean",
+            "key": "mean"
+          },
+          {
+            "title": "R Median",
+            "key": "median"
+          },
+          {
+            "title": "R Mode",
+            "key": "mode"
+          }
+        ]
+      },
+      {
+        "title": "R Percentiles",
+        "key": "percentiles"
+      },
+      {
+        "title": "R Examples",
+        "key": "examples"
+      },
+      {
+        "title": "R Examples",
+        "key": "examples-2"
+      },
+      {
+        "title": "R Compiler",
+        "key": "compiler"
+      },
+      {
+        "title": "R Exercises",
+        "key": "exercises"
+      },
+      {
+        "title": "R Quiz",
+        "key": "quiz"
+      },
+      {
+        "title": "R Syllabus",
+        "key": "syllabus"
+      },
+      {
+        "title": "R Study Plan",
+        "key": "study-plan"
+      },
+      {
+        "title": "R Certificate",
+        "key": "certificate"
+      }
+    ]
+  }
+]

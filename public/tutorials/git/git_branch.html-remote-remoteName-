@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Git Branch - CodeForge</title>
+</head>
+<body>
+    <div id="main">
+        <h1>Git Branch</h1>
+        <p class="w3-text-grey">Git Tutorial</p>
+        
+      <div class="w3-container w3-padding-32">
+        <div class="intro-text"><div style="font-size:1.15em;line-height:1.8;color:#475569;margin-bottom:2rem;">
+      <p><span class="premium-highlight">Git</span> is the industry-standard version control system for tracking code changes and enabling team collaboration.</p>
+      <div style="margin-top:1rem;color:#334155;font-weight:400;">
+        <p>A <strong>branch</strong> is an independent line of development. Branches let you work on features without affecting the main code.</p>
+      </div>
+    </div></div>
+      </div>
+
+      <div class="w3-container">
+        <h2 style="color:#0f172a;font-size:1.5em;font-weight:800;border-bottom:2px solid #e2e8f0;padding-bottom:0.5rem;">Syntax</h2>
+        <div class="w3-padding-16">
+          <p style="color:#334155;font-size:1.05em;">The <strong><span class="premium-highlight">Syntax</span></strong> for <strong>Git Branch</strong> defines the foundational rules of how it is written in Git.</p>
+        </div>
+      </div>
+
+      <div class="w3-container">
+        <h2 style="color:#0f172a;font-size:1.5em;font-weight:800;border-bottom:2px solid #e2e8f0;padding-bottom:0.5rem;">Example</h2>
+        <div class="w3-example">
+          <h3>Example:</h3>
+          <div class="w3-code notranslate">
+            <pre># Branching
+# Create a new branch
+git branch feature-login
+
+# Switch to branch
+git checkout feature-login
+# Or (newer syntax)
+git switch feature-login
+
+# Create and switch
+git checkout -b new-feature
+
+# List branches
+git branch
+
+# Delete branch
+git branch -d feature-login</pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="w3-container">
+        <h2 style="color:#0f172a;font-size:1.5em;font-weight:800;border-bottom:2px solid #e2e8f0;padding-bottom:0.5rem;">Summary</h2>
+        <div class="w3-panel w3-light-grey w3-padding-16">
+          <div style="line-height:1.9;color:#334155;">
+      <p>In this lesson, you explored <strong>Git Branch</strong> as part of the <strong>Git Tutorial</strong> module. By understanding the <strong><span class="premium-highlight">Syntax</span></strong> and testing the live example, you've gained practical insight into Git implementation.</p>
+      <p>👉 Ready to advance? Navigate to the next topic to continue building your skills.</p>
+    </div>
+        </div>
+      </div>
+    
+    </div>
+</body>
+</html>
